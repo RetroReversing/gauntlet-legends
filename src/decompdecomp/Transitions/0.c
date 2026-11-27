@@ -29,3 +29,8 @@ extern f32 m2c_fbits;
 void func_Transitions_E080E6C8_E6C8(void) {
 
 }
+
+void func_Transitions_E080FD54_FD54(void) {
+
+}
+
