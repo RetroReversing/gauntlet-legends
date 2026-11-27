@@ -31,3 +31,8 @@ extern M2C_UNK D_game_E00AD6A8_AD2A8;
 void func_game_E000C430_C030(void) {
     func_game_E0099B30_99730(&D_game_E00AD6A8_AD2A8, 0, 0);
 }
+
+void func_game_E000CE40_CA40(void *arg0) {
+    M2C_FIELD(arg0, s8 *, 3) = 0;
+}
+
