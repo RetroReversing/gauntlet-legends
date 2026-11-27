@@ -29,3 +29,8 @@ extern f32 m2c_fbits;
 s32 func_game_E004D2A8_4CEA8(void) {
     return 0x5F;
 }
+
+void func_game_E005B9AC_5B5AC(void) {
+
+}
+
