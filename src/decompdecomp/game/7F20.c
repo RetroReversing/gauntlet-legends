@@ -56,6 +56,11 @@ u8 func_game_E000853C_813C(void) {
     return D_game_E00AD0C1_ACCC1;
 }
 
+u8 func_game_E00085AC_81AC(void) {
+    extern u8 D_game_E00AD0C2_ACCC2;
+    return D_game_E00AD0C2_ACCC2;
+}
+
 s32 func_game_E00097E4_93E4(void) {
     return 0x200;
 }
