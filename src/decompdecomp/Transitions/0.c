@@ -34,3 +34,7 @@ void func_Transitions_E080FD54_FD54(void) {
 
 }
 
+void func_Transitions_E0816140_16140(void) {
+
+}
+
