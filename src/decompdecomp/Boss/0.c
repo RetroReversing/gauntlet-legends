@@ -46,3 +46,7 @@ void func_Boss_E088A51C_A51C(void) {
 
 }
 
+void func_Boss_E088A524_A524(void) {
+
+}
+
