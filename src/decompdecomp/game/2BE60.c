@@ -34,3 +34,7 @@ s32 func_game_E00315C4_311C4(void) {
     return 1;
 }
 
+s32 func_game_E00315CC_311CC(void) {
+    return 1;
+}
+
