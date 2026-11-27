@@ -29,3 +29,8 @@ extern f32 m2c_fbits;
 u32 func_game_E0086AD8_866D8(u32 arg0) {
     return arg0 >> 8;
 }
+
+void func_game_E0086D0C_8690C(void) {
+
+}
+
