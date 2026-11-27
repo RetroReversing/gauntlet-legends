@@ -44,3 +44,7 @@ void func_game_E0091980_91580(void) {
 
 }
 
+void func_game_E0091988_91588(void) {
+
+}
+
