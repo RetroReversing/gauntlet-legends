@@ -34,3 +34,7 @@ s32 func_Tower_E086735C_735C(void) {
     return 0;
 }
 
+void func_Tower_E0867364_7364(void) {
+
+}
+
