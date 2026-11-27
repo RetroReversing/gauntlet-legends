@@ -36,3 +36,8 @@ void func_game_E009F580_9F180(s32 arg0) {
     D_game_E00A6AB0_A66B0 |= arg0;
     func_game_E0099200_98E00(temp_v0);
 }
+
+void func_game_E009F5C0_9F1C0(void) {
+
+}
+
