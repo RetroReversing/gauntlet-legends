@@ -29,3 +29,8 @@ extern f32 m2c_fbits;
 void func_Boss_E0880B14_B14(void) {
 
 }
+
+void func_Boss_E0880B1C_B1C(void) {
+
+}
+
