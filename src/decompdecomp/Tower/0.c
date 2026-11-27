@@ -29,3 +29,8 @@ extern f32 m2c_fbits;
 void func_Tower_E0864E74_4E74(void) {
 
 }
+
+s32 func_Tower_E086735C_735C(void) {
+    return 0;
+}
+
