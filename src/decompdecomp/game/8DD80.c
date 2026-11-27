@@ -36,3 +36,7 @@ s32 func_game_E00913AC_90FAC(void) {
     return 0;
 }
 
+void func_game_E0091688_91288(void) {
+
+}
+
