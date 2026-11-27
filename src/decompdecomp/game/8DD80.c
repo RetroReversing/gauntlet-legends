@@ -31,3 +31,8 @@ extern M2C_UNK D_game_E00E52BC_E4EBC;
 void func_game_E0091358_90F58(void) {
     func_game_E0099B30_99730(&D_game_E00E52BC_E4EBC, 0, 0);
 }
+
+s32 func_game_E00913AC_90FAC(void) {
+    return 0;
+}
+
