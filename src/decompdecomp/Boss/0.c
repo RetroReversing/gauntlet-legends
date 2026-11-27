@@ -38,3 +38,7 @@ s32 func_Boss_E0881A18_1A18(void) {
     return 0x1E;
 }
 
+void func_Boss_E0881A20_1A20(void) {
+
+}
+
