@@ -109,3 +109,8 @@ void func_game_E00740BC_73CBC(void) {
 
 }
 
+M2C_UNK func_game_E007A25C_79E5C(s32, M2C_UNK);                     /* extern */
+void func_game_E007A13C_79D3C(s32 arg0) {
+    func_game_E007A25C_79E5C(arg0, 5);
+}
+
