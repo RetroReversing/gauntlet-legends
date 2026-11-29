@@ -27,6 +27,12 @@ extern f32 m2c_fbits;
 #endif
 
 extern s32 D_game_E000F554_F154;
+M2C_UNK func_game_E0099A00_99600(M2C_UNK *, M2C_UNK, M2C_UNK); /* extern */
+extern M2C_UNK D_game_E00AE918_AE518;
+void func_game_E000F038_EC38(void) {
+    func_game_E0099A00_99600(&D_game_E00AE918_AE518, 0, 1);
+}
+
 void func_game_E000F180_ED80(void) {
     D_game_E000F554_F154 = 0;
 }
