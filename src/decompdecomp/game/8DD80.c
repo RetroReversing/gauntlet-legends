@@ -57,6 +57,19 @@ void func_game_E009183C_9143C(void) {
     func_game_E008E378_8DF78();
 }
 
+extern s32 (*D_game_E00EA064_E9C64)(s32, s32);
+s32 func_game_E0091928_91528(s32 arg0) {
+    s32 temp_v0;
+    s32 var_a1;
+
+    var_a1 = arg0;
+    temp_v0 = var_a1 & 0xFF000000;
+    if ((temp_v0 != 0x80000000) & (temp_v0 != 0xB0000000)) {
+        var_a1 = D_game_E00EA064_E9C64(var_a1, var_a1);
+    }
+    return var_a1;
+}
+
 void func_game_E0091980_91580(void) {
 
 }
