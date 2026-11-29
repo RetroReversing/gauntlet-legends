@@ -33,6 +33,11 @@ void func_game_E000C38C_BF8C(void) {
     func_game_E008E15C_8DD5C();
 }
 
+M2C_UNK func_game_E0099A00_99600(M2C_UNK *, M2C_UNK, M2C_UNK); /* extern */
+void func_game_E000C408_C008(void) {
+    func_game_E0099A00_99600(&D_game_E00AD6A8_AD2A8, 0, 1);
+}
+
 void func_game_E000C430_C030(void) {
     func_game_E0099B30_99730(&D_game_E00AD6A8_AD2A8, 0, 0);
 }
