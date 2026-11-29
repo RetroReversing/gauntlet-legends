@@ -70,6 +70,11 @@ s32 func_game_E00097E4_93E4(void) {
     return 0x200;
 }
 
+extern M2C_UNK D_game_E00AD440_AD040;
+s32 func_game_E00097EC_93EC(s32 arg0) {
+    return *(&D_game_E00AD440_AD040 + arg0);
+}
+
 void func_game_E0009A1C_961C(void) {
     extern s32 D_game_E0009D3C_993C;
     D_game_E0009D3C_993C = 0;
