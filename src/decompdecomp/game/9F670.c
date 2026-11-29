@@ -41,3 +41,26 @@ u8 func_game_E009FA70_9F670(u16 addr)
     }
     return temp & 0x1f;
 }
+
+s32 func_game_E009FAB8_9F6B8(u8 *p)
+{
+  u8 ret = 0;
+  s32 i, j;
+  u8 mask;
+  for (i = 0; i < 33; i++)
+  {
+    for (j = 7; j >= 0; j--)
+    {
+      mask = (ret & 0x80) ? 0x85 : 0;
+      ret <<= 1;
+      if (i != 32)
+      {
+        ret |= (*p >> j) & 1;
+      }
+      ret ^= mask;
+    }
+    p++;
+  }
+  return ret & 0xFF;
+}
+
