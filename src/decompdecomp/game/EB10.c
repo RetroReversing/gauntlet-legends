@@ -26,6 +26,11 @@ extern f32 m2c_fbits;
 #define M2C_OVERFLOW(a) (0)
 #endif
 
+extern s32 D_game_E000F554_F154;
+void func_game_E000F180_ED80(void) {
+    D_game_E000F554_F154 = 0;
+}
+
 void func_game_E000F1F4_EDF4(void) {
 
 }
