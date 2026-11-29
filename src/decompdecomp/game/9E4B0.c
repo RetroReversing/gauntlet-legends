@@ -29,3 +29,8 @@ extern f32 m2c_fbits;
 void func_game_E009E950_9E550(s32 arg0, ...) {
 
 }
+
+void func_game_E009E964_9E564(s32 arg0, ...) {
+
+}
+
