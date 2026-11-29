@@ -40,3 +40,12 @@ void func_game_E001BE20_1BA20(f32 arg0) {
     D_game_E0131BFC_1317FC = arg0;
 }
 
+extern s8 D_game_E0131C00_131800;
+extern s8 D_game_E0131C01_131801;
+extern s8 D_game_E0131C02_131802;
+void func_game_E001BE2C_1BA2C(s8 arg0, s8 arg1, s8 arg2) {
+    D_game_E0131C00_131800 = arg0;
+    D_game_E0131C01_131801 = arg1;
+    D_game_E0131C02_131802 = arg2;
+}
+
