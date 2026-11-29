@@ -50,6 +50,14 @@ s32 func_game_E004E5DC_4E1DC(void) {
     return D_game_E004EFCC_4EBCC;
 }
 
+M2C_UNK func_game_E0058318_57F18();                            /* extern */
+extern s32 D_game_E0132CA4_1328A4;
+void func_game_E0057EAC_57AAC(void) {
+    if (D_game_E0132CA4_1328A4 != 0) {
+        func_game_E0058318_57F18();
+    }
+}
+
 void func_game_E005B9AC_5B5AC(void) {
 
 }
