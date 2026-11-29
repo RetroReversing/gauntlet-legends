@@ -50,6 +50,11 @@ void func_game_E000CEE0_CAE0(s32 *arg0) {
     *arg0 = 0;
 }
 
+extern s32 D_game_E000EEFC_EAFC;
+s32 func_game_E000ED6C_E96C(void) {
+    return D_game_E000EEFC_EAFC != 0;
+}
+
 void func_game_E000ED7C_E97C(s32 arg0) {
     extern s32 D_game_E000EF00_EB00;
     D_game_E000EF00_EB00 = arg0;
