@@ -27,6 +27,18 @@ extern f32 m2c_fbits;
 #endif
 
 extern s16 D_game_E00D4E90_D4A90;
+M2C_UNK func_game_E00912A4_90EA4();                            /* extern */
+M2C_UNK func_game_E00912EC_90EEC();                            /* extern */
+M2C_UNK func_game_E008254C_8214C(s32);                         /* extern */
+extern u8 D_game_E00A6A80_A6680;
+void func_game_E008279C_8239C(s32 arg0) {
+    if (D_game_E00A6A80_A6680 != 0) {
+        func_game_E00912A4_90EA4();
+        func_game_E008254C_8214C(arg0);
+        func_game_E00912EC_90EEC();
+    }
+}
+
 void func_game_E0083FF0_83BF0(void) {
     D_game_E00D4E90_D4A90 = 0;
 }
