@@ -28,6 +28,18 @@ extern f32 m2c_fbits;
 
 M2C_UNK func_game_E00919A0_915A0();                            /* extern */
 extern s8 D_game_E0105630_105230;
+s32 func_game_E00899D8_895D8();                                /* extern */
+s32 func_game_E008DD30_8D930(s32 arg0) {
+    s32 var_v0;
+
+    var_v0 = arg0;
+    if (func_game_E00899D8_895D8() == -1) { goto __repair_guard_body; }
+return var_v0;
+__repair_guard_body: {
+        return -1;
+    }
+}
+
 void func_game_E008E0A4_8DCA4(s8 arg0) {
     D_game_E0105630_105230 = arg0;
 }
