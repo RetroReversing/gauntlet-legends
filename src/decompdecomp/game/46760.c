@@ -40,6 +40,11 @@ s32 func_game_E004E508_4E108(void) {
     return D_game_E004EFC8_4EBC8;
 }
 
+extern s32 D_game_E004EFCC_4EBCC;
+s32 func_game_E004E5DC_4E1DC(void) {
+    return D_game_E004EFCC_4EBCC;
+}
+
 void func_game_E005B9AC_5B5AC(void) {
 
 }
