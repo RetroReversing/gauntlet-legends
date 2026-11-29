@@ -54,6 +54,11 @@ void func_game_E005B9AC_5B5AC(void) {
 
 }
 
+extern f32 D_game_E0067FB4_67BB4;
+void func_game_E0066A80_66680(f32 arg0) {
+    D_game_E0067FB4_67BB4 = arg0;
+}
+
 s32 func_game_E0066AAC_666AC(void) {
     extern s32 D_game_E0067FAC_67BAC;
     return D_game_E0067FAC_67BAC;
