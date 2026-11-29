@@ -41,6 +41,11 @@ void func_game_E00083A0_7FA0(void) {
     func_game_E0099B30_99730(&D_game_E00AD468_AD068, 0, 0);
 }
 
+extern M2C_UNK D_game_E00AD0C8_ACCC8;
+s32 func_game_E00083F4_7FF4(s32 arg0) {
+    return *(&D_game_E00AD0C8_ACCC8 + arg0);
+}
+
 s32 func_game_E0008408_8008(void) {
     extern s32 D_game_E00AD0D8_ACCD8;
     return D_game_E00AD0D8_ACCD8;
