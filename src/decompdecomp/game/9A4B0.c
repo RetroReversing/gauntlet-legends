@@ -29,6 +29,10 @@ extern f32 m2c_fbits;
 s32 func_game_E00991E0_98DE0();                                /* extern */
 M2C_UNK func_game_E0099200_98E00(s32);                         /* extern */
 extern void *D_game_E00A7924_A7524;
+s32 func_game_E009A8B0_9A4B0(void) {
+    return *(volatile s32 *)0xA4400010;
+}
+
 void func_game_E009ABF0_9A7F0(s32 mq, s32 msg, s16 retraceCount) {
     s32 saved;
 
