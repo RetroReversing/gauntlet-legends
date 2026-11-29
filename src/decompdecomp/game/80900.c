@@ -48,6 +48,23 @@ void func_game_E008279C_8239C(s32 arg0) {
     }
 }
 
+s32 func_game_E008254C_8214C();
+extern char D_game_E00CCEB4_CCAB4[];
+void func_game_E00827E0_823E0(void) {
+    s32 temp_a0;
+    s32 var_s0;
+    u32 var_s1;
+
+    var_s1 = 0;
+    var_s0 = 0;
+    do {
+        temp_a0 = *(s32 *)(D_game_E00CCEB4_CCAB4 + var_s0);
+        var_s0 += 0xFF8;
+        var_s1 += 1;
+        func_game_E008254C_8214C(temp_a0);
+    } while (var_s1 < 8U);
+}
+
 M2C_UNK func_game_E008329C_82E9C(s32, M2C_UNK, M2C_UNK);       /* extern */
 void func_game_E0083BCC_837CC(s32 arg0, M2C_UNK arg1) {
     if (D_game_E00A6A80_A6680 != 0) {
