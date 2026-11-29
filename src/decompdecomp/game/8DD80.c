@@ -40,6 +40,11 @@ void func_game_E0091688_91288(void) {
 
 }
 
+M2C_UNK func_game_E008E378_8DF78();                            /* extern */
+void func_game_E009183C_9143C(void) {
+    func_game_E008E378_8DF78();
+}
+
 void func_game_E0091980_91580(void) {
 
 }
