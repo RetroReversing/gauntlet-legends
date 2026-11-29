@@ -57,6 +57,11 @@ void func_game_E009183C_9143C(void) {
     func_game_E008E378_8DF78();
 }
 
+extern s32 D_game_E00E522C_E4E2C;
+s32 func_game_E009189C_9149C(s32 arg0) {
+    return M2C_FIELD(((arg0 * 0x68) + D_game_E00E522C_E4E2C), s32 *, 0x14);
+}
+
 extern s32 (*D_game_E00EA064_E9C64)(s32, s32);
 s32 func_game_E0091928_91528(s32 arg0) {
     s32 temp_v0;
