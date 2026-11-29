@@ -26,6 +26,24 @@ extern f32 m2c_fbits;
 #define M2C_OVERFLOW(a) (0)
 #endif
 
+void func_game_E0098780_98380(void *arg0, s32 *arg1) {
+    float (*__repair_matrix_rows)[4] = (float (*)[4])arg0;
+    int __repair_matrix_row, __repair_matrix_pair;
+    int __repair_matrix_first, __repair_matrix_second;
+    int *__repair_matrix_integer, *__repair_matrix_fraction;
+
+    __repair_matrix_integer = (int *)arg1;
+    __repair_matrix_fraction = (int *)((u8 *)arg1 + 0x20);
+
+    for (__repair_matrix_row = 0; __repair_matrix_row < 4; __repair_matrix_row++)
+    for (__repair_matrix_pair = 0; __repair_matrix_pair < 2; __repair_matrix_pair++) {
+        __repair_matrix_first = (long)(__repair_matrix_rows[__repair_matrix_row][__repair_matrix_pair * 2] * (float)0x10000);
+        __repair_matrix_second = (long)(__repair_matrix_rows[__repair_matrix_row][__repair_matrix_pair * 2 + 1] * (float)0x10000);
+        *(__repair_matrix_integer++) = (__repair_matrix_first & 0xffff0000) | ((u32)__repair_matrix_second >> 16);
+        *(__repair_matrix_fraction++) = (((u32)__repair_matrix_first << 16) & 0xffff0000) | (__repair_matrix_second & 0xffff);
+    }
+}
+
 void func_game_E0098818_98418(f32 *arg0, s32 *arg1)
 {
     volatile s32 sp0;
