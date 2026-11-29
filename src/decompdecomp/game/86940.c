@@ -30,3 +30,8 @@ s32 func_game_E0087A94_87694(s32 arg0, s32);
 s32 func_game_E0087D20_87920(s32 arg0) {
     return func_game_E0087A94_87694(arg0, arg0 + 196) & 0xFFFF;
 }
+
+s32 func_game_E0087D40_87940(s32 arg0) {
+    return func_game_E0087A94_87694(arg0, arg0 + 214) & 0xFFFF;
+}
+
