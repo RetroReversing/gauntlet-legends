@@ -38,3 +38,8 @@ void func_Transitions_E0816140_16140(void) {
 
 }
 
+M2C_UNK func_E0008548();                            /* extern */
+void func_Transitions_E081A884_1A884(void) {
+    func_E0008548();
+}
+
