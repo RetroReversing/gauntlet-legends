@@ -49,6 +49,11 @@ void func_game_E005B9AC_5B5AC(void) {
 
 }
 
+s32 func_game_E0066AAC_666AC(void) {
+    extern s32 D_game_E0067FAC_67BAC;
+    return D_game_E0067FAC_67BAC;
+}
+
 void func_game_E0073B84_73784(void) {
 
 }
