@@ -30,6 +30,11 @@ u32 func_game_E0086AD8_866D8(u32 arg0) {
     return arg0 >> 8;
 }
 
+extern u8 D_game_E00A6A80_A6680;
+u8 func_game_E0086D00_86900(void) {
+    return D_game_E00A6A80_A6680;
+}
+
 void func_game_E0086D0C_8690C(void) {
 
 }
