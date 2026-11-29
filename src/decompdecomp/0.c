@@ -47,6 +47,15 @@ void func_Boss_E0885870_5870(void) {
     D_Boss_E088E514_E514 = 0;
 }
 
+extern s32 D_Boss_E088E520_E520;
+extern s32 D_Boss_E088E528_E528;
+extern s32 D_Boss_E088E524_E524;
+void func_Boss_E088879C_879C(void) {
+    D_Boss_E088E520_E520 = 0;
+    D_Boss_E088E524_E524 = 0;
+    D_Boss_E088E528_E528 = 0;
+}
+
 void func_Boss_E0888CAC_8CAC(void) {
     extern s32 D_Boss_E088F940_F940;
     D_Boss_E088F940_F940 = 0;
