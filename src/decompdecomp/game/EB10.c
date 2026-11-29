@@ -34,3 +34,9 @@ void func_game_E000F180_ED80(void) {
 void func_game_E000F1F4_EDF4(void) {
 
 }
+
+extern f32 D_game_E01349A4_1345A4;
+f32 func_game_E000F364_EF64(void) {
+    return D_game_E01349A4_1345A4;
+}
+
