@@ -70,3 +70,8 @@ void func_game_E0009A1C_961C(void) {
     D_game_E0009D3C_993C = 0;
 }
 
+s32 func_game_E0009A28_9628(void) {
+    extern s32 D_game_E0009D3C_993C;
+    return D_game_E0009D3C_993C;
+}
+
