@@ -27,6 +27,16 @@ extern f32 m2c_fbits;
 #endif
 
 M2C_UNK func_game_E0002490_2090();                            /* extern */
+M2C_UNK func_game_E002C54C_2C14C();                            /* extern */
+M2C_UNK func_game_E002C4A8_2C0A8();                            /* extern */
+extern s32 D_game_E00FCF90_FCB90;
+void func_game_E002C610_2C210(void) {
+    if (D_game_E00FCF90_FCB90 == 0) {
+        func_game_E002C4A8_2C0A8();
+        func_game_E002C54C_2C14C();
+    }
+}
+
 void func_game_E002DB48_2D748(void) {
     func_game_E0002490_2090();
 }
