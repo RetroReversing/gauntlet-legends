@@ -27,6 +27,16 @@ extern f32 m2c_fbits;
 #endif
 
 M2C_UNK func_game_E009FEF0_9FAF0(s32, s32, M2C_UNK, u8 *, s32); /* extern */
+u16 func_game_E00A02B0_9FEB0(u8 *arg0, s32 arg1) {
+    s32 sum = 0;
+    s32 i;
+    for (i = 0; i < arg1; i++) {
+        sum += *arg0++;
+        sum &= 0xFFFF;
+    }
+    return sum;
+}
+
 /* Sums the 14 halfwords of data into *sum and their one's complements into *inv_sum. */ s32 func_game_E00A02E8_9FEE8(u16 *data, u16 *sum, u16 *inv_sum) {
     char *p;
     u16 word;
