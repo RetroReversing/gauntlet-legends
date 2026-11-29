@@ -86,6 +86,18 @@ s32 func_game_E009189C_9149C(s32 arg0) {
     return M2C_FIELD(((arg0 * 0x68) + D_game_E00E522C_E4E2C), s32 *, 0x14);
 }
 
+M2C_UNK func_game_E0099470_99070(void *, M2C_UNK);             /* extern */
+void func_game_E00918E0_914E0(void *arg0, s32 arg1) {
+    void *temp_a0;
+
+    temp_a0 = (char *)((arg1 * 2)); temp_a0 += (s32)(arg0);
+    M2C_FIELD(temp_a0, u16 *, 0) = (u16) M2C_FIELD(arg0, u16 *, 0);
+    M2C_FIELD(temp_a0, u16 *, 2) = (u16) M2C_FIELD(arg0, u16 *, 2);
+    M2C_FIELD(temp_a0, u16 *, 4) = (u16) M2C_FIELD(arg0, u16 *, 4);
+    M2C_FIELD(temp_a0, u16 *, 6) = (u16) M2C_FIELD(arg0, u16 *, 6);
+    func_game_E0099470_99070(temp_a0, 8);
+}
+
 extern s32 (*D_game_E00EA064_E9C64)(s32, s32);
 s32 func_game_E0091928_91528(s32 arg0) {
     s32 temp_v0;
