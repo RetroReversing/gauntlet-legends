@@ -40,6 +40,9 @@ __repair_guard_body: {
     }
 }
 
+extern char D_game_E0139D90_139990[];
+/* Returns the s16 entry of D_game_E0139D90_139990 for the slot index (low 4 bits). */ s16 func_game_E008DD68_8D968(s32 slot) { return *(s16 *)(D_game_E0139D90_139990 + ((slot & 0xF) * 2)); }
+
 void func_game_E008E0A4_8DCA4(s8 arg0) {
     D_game_E0105630_105230 = arg0;
 }
