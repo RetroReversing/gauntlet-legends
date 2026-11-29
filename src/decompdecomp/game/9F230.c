@@ -26,6 +26,10 @@ extern f32 m2c_fbits;
 #define M2C_OVERFLOW(a) (0)
 #endif
 
+s32 func_game_E009F630_9F230(void) {
+    return *(volatile s32 *)0xA4040010;
+}
+
 void func_game_E009F640_9F240(s32 arg0) {
     *(volatile s32 *)0xA4040010 = arg0;
 }
