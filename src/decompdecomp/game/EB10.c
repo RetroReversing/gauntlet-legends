@@ -46,3 +46,7 @@ f32 func_game_E000F364_EF64(void) {
     return D_game_E01349A4_1345A4;
 }
 
+s32 func_game_E000F53C_F13C(s32 arg0) {
+    return (arg0 & 0x0FFFFFFF) | 0xB0000000;
+}
+
