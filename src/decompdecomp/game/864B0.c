@@ -53,3 +53,9 @@ void func_game_E0086D0C_8690C(void) {
 
 }
 
+extern s32 D_game_E00FF25C_FEE5C;
+s32 func_game_E0086D14_86914(void) {
+    if (D_game_E00A6A80_A6680 != 0) return (s32)&D_game_E00FF25C_FEE5C;
+    return 0;
+}
+
