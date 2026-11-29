@@ -57,6 +57,13 @@ s32 func_game_E009B300_9AF00(s32 mq)
     return result;
 }
 
+s32 func_game_E009B71C_9B31C(s32 *, s32);
+void func_game_E009B380_9AF80(void *queryBuf) {
+    s32 initData;
+
+    func_game_E009B71C_9B31C(&initData, (s32)queryBuf);
+}
+
 s32 func_game_E009B3A0_9AFA0(s32 arg0) {
     s32 temp_v0;
 
