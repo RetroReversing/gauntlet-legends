@@ -61,3 +61,8 @@ void func_game_E0091998_91598(void)
 {
 }
 
+extern s8 D_game_E00E5228_E4E28;
+void func_game_E00919A0_915A0(void) {
+    D_game_E00E5228_E4E28 = 1;
+}
+
