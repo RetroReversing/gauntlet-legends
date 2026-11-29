@@ -28,6 +28,14 @@ extern f32 m2c_fbits;
 
 extern s32 D_game_E012A5F8_12A1F8;
 extern s32 D_game_E0142F30_142B30;
+extern unsigned char D_game_E00A6A80_A6680;
+int func_game_E0085288_84E88(void *arg0) {
+    if (D_game_E00A6A80_A6680 != 0) {
+        return (*(unsigned short *)((char *)arg0 + 8)) & 1;
+    }
+    return 0;
+}
+
 void func_game_E0086520_86120(void) {
     D_game_E0142F30_142B30 = 0;
     D_game_E012A5F8_12A1F8 = 0;
