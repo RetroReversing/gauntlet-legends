@@ -32,6 +32,14 @@ void func_game_E008E0A4_8DCA4(s8 arg0) {
     D_game_E0105630_105230 = arg0;
 }
 
+M2C_UNK func_game_E009183C_9143C();                            /* extern */
+extern u8 D_game_E00A6A80_A6680;
+void func_game_E008E0B0_8DCB0(void) {
+    if (D_game_E00A6A80_A6680 != 0) {
+        func_game_E009183C_9143C();
+    }
+}
+
 void func_game_E008E15C_8DD5C(void) {
     func_game_E00919A0_915A0();
 }
