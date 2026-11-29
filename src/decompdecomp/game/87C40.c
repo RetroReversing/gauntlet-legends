@@ -42,3 +42,7 @@ s32 func_game_E008970C_8930C(void *arg0, void *arg1) {
     return M2C_FIELD(arg0, u16 *, 4) - M2C_FIELD(arg1, u16 *, 4);
 }
 
+s32 func_game_E008971C_8931C(u16 *arg0, u16 *arg1) {
+    return *arg0 - *arg1;
+}
+
