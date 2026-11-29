@@ -31,6 +31,11 @@ void func_game_E0083FF0_83BF0(void) {
     D_game_E00D4E90_D4A90 = 0;
 }
 
+s32 func_game_E0088E34_88A34(s32); /* matched callee */
+void func_game_E00842BC_83EBC(s32 arg0) {
+    func_game_E0088E34_88A34(arg0 & 0xFFFF);
+}
+
 s32 func_game_E0084804_84404(void) {
     return 0;
 }
