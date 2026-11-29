@@ -31,6 +31,10 @@ void func_game_E00868D4_864D4(void) {
     D_game_E00EA06C_E9C6C();
 }
 
+void func_game_E0086A68_86668(s32 *arg0) {
+    *arg0 <<= 8;
+}
+
 u32 func_game_E0091FDC_91BDC(M2C_UNK);                         /* extern */
 void func_game_E0086A78_86678(u32 *arg0, M2C_UNK arg1) {
     *arg0 = (u32) (((u32) (*arg0 << 0x10) / func_game_E0091FDC_91BDC(arg1)) * 0x3E8) >> 5;
