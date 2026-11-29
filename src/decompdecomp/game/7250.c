@@ -36,3 +36,15 @@ void func_game_E000774C_734C(void *arg0, void *arg1, s32 arg2) {
     M2C_FIELD(arg0, M2C_UNK **, 0x260) = arg1;
     func_game_E0099340_98F40(temp_v0);
 }
+
+void func_game_E009A800_9A400(void); /* matched callee */
+void func_game_E00080D0_7CD0(void *arg0) {
+    void *temp_a0;
+
+    temp_a0 = M2C_FIELD(arg0, M2C_UNK **, 0x274);
+    if (M2C_FIELD(temp_a0, s32 *, 0x10) == 1) {
+        M2C_FIELD(temp_a0, s32 *, 4) = (s32) (M2C_FIELD(temp_a0, s32 *, 4) | 0x10);
+        func_game_E009A800_9A400();
+    }
+}
+
