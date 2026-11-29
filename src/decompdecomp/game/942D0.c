@@ -46,3 +46,8 @@ __repair_literal = 0;
         } while (var_v1 < (s32) D_game_E0142C14_142814);
     }
 }
+
+s32 func_game_E0094B58_94758(s32 arg0) {
+    return (arg0 + 4) * 2;
+}
+
