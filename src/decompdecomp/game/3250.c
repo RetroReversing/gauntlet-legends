@@ -30,3 +30,8 @@ s32 func_game_E000449C_409C();
 void func_game_E0004544_4144(s32 arg0, s32 arg1, s32 arg2) {
     func_game_E000449C_409C(arg0, arg1, arg2, 0);
 }
+
+void func_game_E0004560_4160(s32 arg0, s32 arg1, s32 arg2) {
+    D_802786D4(arg0, arg1, arg2, 1);
+}
+
