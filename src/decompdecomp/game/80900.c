@@ -31,6 +31,15 @@ M2C_UNK func_game_E00912A4_90EA4();                            /* extern */
 M2C_UNK func_game_E00912EC_90EEC();                            /* extern */
 M2C_UNK func_game_E008254C_8214C(s32);                         /* extern */
 extern u8 D_game_E00A6A80_A6680;
+M2C_UNK func_game_E00822C4_81EC4(s32);                         /* extern */
+void func_game_E0082508_82108(s32 arg0) {
+    if (D_game_E00A6A80_A6680 != 0) {
+        func_game_E00912A4_90EA4();
+        func_game_E00822C4_81EC4(arg0);
+        func_game_E00912EC_90EEC();
+    }
+}
+
 void func_game_E008279C_8239C(s32 arg0) {
     if (D_game_E00A6A80_A6680 != 0) {
         func_game_E00912A4_90EA4();
