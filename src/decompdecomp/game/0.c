@@ -29,3 +29,13 @@ extern f32 m2c_fbits;
 void func_game_E00005E8_1E8(s32 arg0, s32 arg1) {
     func_game_E0000860_460(arg1);
 }
+
+extern s32 D_game_E00ACF08_ACB08;
+extern s32 D_game_E00ACF10_ACB10;
+extern s32 D_game_E00ACF0C_ACB0C;
+void func_game_E00009F0_5F0(s32 arg0, s32 arg1) {
+    D_game_E00ACF08_ACB08 = arg0;
+    D_game_E00ACF10_ACB10 = arg1;
+    D_game_E00ACF0C_ACB0C = 0;
+}
+
