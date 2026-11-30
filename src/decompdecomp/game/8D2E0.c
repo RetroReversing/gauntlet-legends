@@ -43,6 +43,20 @@ __repair_guard_body: {
 extern char D_game_E0139D90_139990[];
 /* Returns the s16 entry of D_game_E0139D90_139990 for the slot index (low 4 bits). */ s16 func_game_E008DD68_8D968(s32 slot) { return *(s16 *)(D_game_E0139D90_139990 + ((slot & 0xF) * 2)); }
 
+s32 func_game_E00912A4_90EA4();
+s32 func_game_E00912EC_90EEC();
+s16 func_game_E008DD80_8D980(s32 arg0, u16 arg1) {
+    s32 __repair_index;
+    u16 temp_s1;
+
+    __repair_index = arg0 & 0xF;
+    func_game_E00912A4_90EA4();
+    temp_s1 = ((u16 *) D_game_E0139D90_139990)[__repair_index];
+    ((u16 *) D_game_E0139D90_139990)[__repair_index] = arg1;
+    func_game_E00912EC_90EEC();
+    return (s16) temp_s1;
+}
+
 M2C_UNK func_game_E00912A4_90EA4();                            /* extern */
 M2C_UNK func_game_E00912EC_90EEC();                            /* extern */
 M2C_UNK func_game_E0094100_93D00(s32, s32, s32);               /* extern */
