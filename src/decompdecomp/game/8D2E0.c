@@ -69,6 +69,15 @@ extern u8 gWorkerThreadActive;
     }
 }
 
+M2C_UNK func_game_E0093D14_93914(s32, s32, s32, M2C_UNK, s32); /* extern */
+/* Ramps one sound channel under the worker lock, if the sound worker thread is running. */ void func_game_E008DF98_8DB98(s32 channel, s32 duration, s32 target) {
+    if (gWorkerThreadActive != 0) {
+        func_game_E00912A4_90EA4();
+        func_game_E0093D14_93914(channel & 0xFF, duration & 0xFFFF, target & 0xFF, 0, 0);
+        func_game_E00912EC_90EEC();
+    }
+}
+
 void func_game_E008E0A4_8DCA4(s8 arg0) {
     D_game_E0105630_105230 = arg0;
 }
