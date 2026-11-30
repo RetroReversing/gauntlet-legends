@@ -43,6 +43,18 @@ __repair_guard_body: {
 extern char D_game_E0139D90_139990[];
 /* Returns the s16 entry of D_game_E0139D90_139990 for the slot index (low 4 bits). */ s16 func_game_E008DD68_8D968(s32 slot) { return *(s16 *)(D_game_E0139D90_139990 + ((slot & 0xF) * 2)); }
 
+M2C_UNK func_game_E00912A4_90EA4();                            /* extern */
+M2C_UNK func_game_E00912EC_90EEC();                            /* extern */
+M2C_UNK func_game_E0094100_93D00(s32, s32, s32);               /* extern */
+extern u8 gWorkerThreadActive;
+/* Starts a channel ramp under the worker lock; does nothing if the worker thread is inactive. */ void func_game_E008DF34_8DB34(s32 channel, s32 target, s32 duration) {
+    if (gWorkerThreadActive != 0) {
+        func_game_E00912A4_90EA4();
+        func_game_E0094100_93D00(channel & 0xFF, target & 0xFFFF, duration & 0xFF);
+        func_game_E00912EC_90EEC();
+    }
+}
+
 void func_game_E008E0A4_8DCA4(s8 arg0) {
     D_game_E0105630_105230 = arg0;
 }
