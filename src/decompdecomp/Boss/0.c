@@ -75,6 +75,11 @@ void func_Boss_E0888CAC_8CAC(void) {
     D_Boss_E088F940_F940 = 0;
 }
 
+M2C_UNK func_E007DE28(M2C_UNK);       /* extern */
+void func_Boss_E0889F9C_9F9C(void) {
+    func_E007DE28(1);
+}
+
 void func_Boss_E088A51C_A51C(void) {
 
 }
