@@ -88,3 +88,9 @@ void func_Boss_E088A524_A524(void) {
 
 }
 
+extern s32 D_Boss_E088E6B0_E6B0;
+s32 func_Boss_E088DDE8_DDE8(void) {
+    D_Boss_E088E6B0_E6B0 = 0;
+    return 0;
+}
+
