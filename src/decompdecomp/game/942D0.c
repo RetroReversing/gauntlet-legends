@@ -51,3 +51,15 @@ s32 func_game_E0094B58_94758(s32 arg0) {
     return (arg0 + 4) * 2;
 }
 
+M2C_UNK func_game_E00912A4_90EA4();                            /* extern */
+M2C_UNK func_game_E00912EC_90EEC();                            /* extern */
+M2C_UNK func_game_E00916F4_912F4(s32, s32, s32, s32, s32);     /* extern */
+extern u8 D_game_E00A6A80_A6680;
+void func_game_E0094B64_94764(s32 arg0, u8 arg1, u8 arg2, u8 arg3, u8 arg4) {
+    if ((D_game_E00A6A80_A6680 != 0) & (~arg0 != 0)) {
+        func_game_E00912A4_90EA4();
+        func_game_E00916F4_912F4(arg0, (arg1 & 0xFF) << 0x10, (arg2 & 0xFF) << 0x10, (arg3 & 0xFF) << 0x10, arg4 << 0x10);
+        func_game_E00912EC_90EEC();
+    }
+}
+
