@@ -58,6 +58,31 @@ void func_game_E0093584_93184(void) {
     }
 }
 
+extern s32 func_game_E00899D8_895D8(void);
+extern u8 D_game_E00A6A80_A6680;
+extern s32 D_game_E013654C_13614C;
+extern s32 D_game_E0136560_136160;
+extern s32 D_game_E013659C_13619C;
+s32 func_game_E0093BEC_937EC(void) {
+    s32 key, found;
+    u32 offset;
+    found = -1;
+    if (D_game_E00A6A80_A6680 != 0) {
+        key = func_game_E00899D8_895D8();
+        if (key != -1) {
+            do {
+                { u32 index = (u8)key; offset = (index * 13) << 5; }
+                if (*(s32 *)((u8 *)&D_game_E013659C_13619C + offset) == key) {
+                    found = 0;
+                    *(s32 *)((u8 *)&D_game_E0136560_136160 + offset) |= 8;
+                }
+                key = *(s32 *)((u8 *)&D_game_E013654C_13614C + offset);
+            } while (key != -1);
+        }
+    }
+    return found;
+}
+
 extern s32 D_game_E0128500_128100;
 extern s32 D_game_E0128504_128104;
 extern s32 D_game_E012850C_12810C;
