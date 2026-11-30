@@ -42,6 +42,11 @@ void func_Boss_E0881A20_1A20(void) {
 
 }
 
+void func_Boss_E0885870_5870(void) {
+    extern s32 D_Boss_E088E514_E514;
+    D_Boss_E088E514_E514 = 0;
+}
+
 void func_Boss_E088A51C_A51C(void) {
 
 }
