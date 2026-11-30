@@ -27,6 +27,14 @@ extern f32 m2c_fbits;
 #endif
 
 extern s32 func_game_E0010CCC_108CC;
+s32 func_game_E0010C90_10890(void) {
+    s32 temp_v0;
+
+    temp_v0 = (func_game_E0010CCC_108CC * 0x41C64E6D) + 0x3039;
+    func_game_E0010CCC_108CC = temp_v0;
+    return (temp_v0 >> 0x10) & 0x7FFF;
+}
+
 void func_game_E0010CC0_108C0(s32 arg0) {
     func_game_E0010CCC_108CC = arg0;
 }
