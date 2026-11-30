@@ -34,6 +34,14 @@ void func_game_E0027434_27034(s32 arg0, s32 arg1) {
     func_game_E0027388_26F88(arg0, arg1, 2);
 }
 
+extern M2C_UNK *D_game_E0142C10_142810;
+extern s32 D_game_E00FD950_FD550;
+extern M2C_UNK D_game_E01291C0_128DC0;
+void func_game_E0027530_27130(void) {
+    D_game_E00FD950_FD550 = 0;
+    D_game_E0142C10_142810 = &D_game_E01291C0_128DC0;
+}
+
 void func_game_E0028160_27D60(void) {
     D_game_E00FF078_FEC78 = 0;
     D_game_E013C1B0_13BDB0 = 0;
