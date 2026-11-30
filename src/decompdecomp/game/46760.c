@@ -118,6 +118,11 @@ s32 func_game_E006C044_6BC44(void) {
     return D_game_E01279F8_1275F8;
 }
 
+extern s16 D_game_E006CA60_6C660;
+s16 func_game_E006C050_6BC50(void) {
+    return D_game_E006CA60_6C660;
+}
+
 extern s32 D_game_E0131C84_131884;
 void func_game_E006EA18_6E618(void) {
     D_game_E0131C84_131884 = 0;
