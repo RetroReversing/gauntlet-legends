@@ -47,6 +47,20 @@ void func_Boss_E0885870_5870(void) {
     D_Boss_E088E514_E514 = 0;
 }
 
+extern s32 D_Boss_E088FC5C_FC5C;
+void func_Boss_E0885FDC_5FDC(void) {
+    char *var_v0;
+    s32 var_v1;
+
+    var_v1 = 3;
+    var_v0 = &D_Boss_E088FC5C_FC5C;
+    do {
+        *(s32 *)var_v0 = 0;
+        var_v1 -= 1;
+        var_v0 -= 4;
+    } while (var_v1 >= 0);
+}
+
 void func_Boss_E0888CAC_8CAC(void) {
     extern s32 D_Boss_E088F940_F940;
     D_Boss_E088F940_F940 = 0;
