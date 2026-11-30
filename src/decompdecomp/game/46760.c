@@ -61,6 +61,17 @@ void func_game_E00547F0_543F0(void) {
     } while (var_s0 < 4);
 }
 
+M2C_UNK func_game_E0056ACC_566CC(s32);                         /* extern */
+void func_game_E0056A94_56694(void) {
+    s32 var_s0;
+
+    var_s0 = 0;
+    do {
+        func_game_E0056ACC_566CC(var_s0);
+        var_s0 += 1;
+    } while (var_s0 < 4);
+}
+
 M2C_UNK func_game_E0058318_57F18();                            /* extern */
 extern s32 D_game_E0132CA4_1328A4;
 void func_game_E0057EAC_57AAC(void) {
