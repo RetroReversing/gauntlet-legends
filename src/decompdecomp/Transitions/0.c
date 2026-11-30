@@ -73,3 +73,14 @@ void func_Transitions_E081AB18_1AB18(void) {
     } while (var_s0 < 4);
 }
 
+M2C_UNK func_Transitions_E081A978_1A978(s32);                         /* extern */
+void func_Transitions_E081AB50_1AB50(void) {
+    s32 var_s0;
+
+    var_s0 = 0;
+    do {
+        func_Transitions_E081A978_1A978(var_s0);
+        var_s0 += 1;
+    } while (var_s0 < 4);
+}
+
