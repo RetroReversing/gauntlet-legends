@@ -65,6 +65,15 @@ void func_game_E00827E0_823E0(void) {
     } while (var_s1 < 8U);
 }
 
+M2C_UNK func_game_E0082ECC_82ACC(s32, s32, M2C_UNK, s32);      /* extern */
+void func_game_E00830DC_82CDC(u8 arg0, u16 arg1, M2C_UNK arg2, u8 arg3) {
+    if (D_game_E00A6A80_A6680 != 0) {
+        func_game_E00912A4_90EA4();
+        func_game_E0082ECC_82ACC(arg0 & 0xFF, arg1 & 0xFFFF, arg2, arg3 & 0xFF);
+        func_game_E00912EC_90EEC();
+    }
+}
+
 M2C_UNK func_game_E008329C_82E9C(s32, M2C_UNK, M2C_UNK);       /* extern */
 void func_game_E0083BCC_837CC(s32 arg0, M2C_UNK arg1) {
     if (D_game_E00A6A80_A6680 != 0) {
