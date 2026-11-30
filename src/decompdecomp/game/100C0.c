@@ -46,3 +46,27 @@ u8 *func_game_E00104C0_100C0(u8 *arg0, u8 *arg1) {
     }
     return arg0;
 }
+
+u8 *func_game_E00104F0_100F0(u8 *arg0, u8 *arg1) {
+    u8 *temp_v1;
+    u8 *var_a0;
+    u8 *var_a1;
+    u8 temp_v0;
+
+    var_a0 = arg0;
+    var_a1 = arg1;
+    temp_v1 = var_a0;
+    if (*temp_v1 != 0) {
+        do {
+            var_a0 += 1;
+        } while (*var_a0 != 0);
+    }
+    do {
+        temp_v0 = *var_a1;
+        var_a1 += 1;
+        *var_a0 = temp_v0;
+        var_a0 += 1;
+    } while (temp_v0 != 0);
+    return temp_v1;
+}
+
