@@ -26,6 +26,33 @@ extern f32 m2c_fbits;
 #define M2C_OVERFLOW(a) (0)
 #endif
 
+s32 func_game_E0091980_91580();
+extern s32 D_game_E00DACDC_DA8DC;
+extern s32 D_game_E00DAD40_DA940;
+extern s32 D_game_E00DED44_DE944;
+extern s32 D_game_E00DF548_DF148;
+extern s32 D_game_E00E014C_DFD4C;
+extern char D_game_E00E0150_DFD50[];
+extern char D_game_E00E0152_DFD52[];
+extern s32 D_game_E00E4950_E4550;
+void func_game_E0089664_89264(void) {
+    s32 var_v1;
+
+    var_v1 = 0;
+    D_game_E00DACDC_DA8DC = 0;
+    D_game_E00DAD40_DA940 = 0;
+    D_game_E00DED44_DE944 = 0;
+    D_game_E00DF548_DF148 = 0;
+    D_game_E00E4950_E4550 = 0;
+    D_game_E00E014C_DFD4C = 0;
+    do {
+        *(s16 *)(D_game_E00E0150_DFD50 + var_v1) = 0;
+        *(s16 *)(D_game_E00E0152_DFD52 + var_v1) = 0;
+        var_v1 += 4;
+    } while (var_v1 < 0x800);
+    func_game_E0091980_91580();
+}
+
 s32 func_game_E00896DC_892DC(void *arg0, void *arg1) {
     return M2C_FIELD(arg0, u16 *, 4) - M2C_FIELD(arg1, u16 *, 4);
 }
