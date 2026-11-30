@@ -85,3 +85,14 @@ s32 func_game_E0009A28_9628(void) {
     return D_game_E0009D3C_993C;
 }
 
+M2C_UNK func_game_E0009CB8_98B8(s32);                         /* extern */
+void func_game_E0009CF0_98F0(void) {
+    s32 var_s0;
+
+    var_s0 = 0;
+    do {
+        func_game_E0009CB8_98B8(var_s0);
+        var_s0 += 1;
+    } while (var_s0 < 4);
+}
+
