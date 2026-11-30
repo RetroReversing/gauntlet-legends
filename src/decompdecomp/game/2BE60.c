@@ -41,6 +41,11 @@ void func_game_E002DB48_2D748(void) {
     func_game_E0002490_2090();
 }
 
+M2C_UNK func_game_E0030724_30324(s32, M2C_UNK);                     /* extern */
+void func_game_E00307AC_303AC(s32 arg0) {
+    func_game_E0030724_30324(arg0, -1);
+}
+
 s32 func_game_E00315BC_311BC(void) {
     return 1;
 }
