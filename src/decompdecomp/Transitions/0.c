@@ -62,3 +62,14 @@ void func_Transitions_E081A884_1A884(void) {
     func_E0008548();
 }
 
+M2C_UNK func_Transitions_E081A930_1A930(s32);                         /* extern */
+void func_Transitions_E081AB18_1AB18(void) {
+    s32 var_s0;
+
+    var_s0 = 0;
+    do {
+        func_Transitions_E081A930_1A930(var_s0);
+        var_s0 += 1;
+    } while (var_s0 < 4);
+}
+
