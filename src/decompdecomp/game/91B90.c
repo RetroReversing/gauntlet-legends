@@ -33,6 +33,20 @@ void func_game_E0091F90_91B90(s32 value, s32 channel, s32 arg2) {
     *((s32 *)((s8 *)&D_game_E00E52E0_E4EE0 + ((slot & 255) * 4))) = (((unsigned)value << 3) * 3 << 9) / 240;
 }
 
+s32 func_game_E0092080_91C80(s32, s32, s32);                   /* extern */
+s32 func_game_E0087994_87594(s32, s32);                        /* extern */
+s32 func_game_E009228C_91E8C(s32 arg0, s32 arg1, s32 arg2) {
+    s32 temp_s0;
+    s32 temp_s1;
+    s32 temp_v0;
+
+    temp_s0 = arg1 & 0xFF;
+    if ((temp_s0 == 0xFF) || (temp_s1 = arg2 & 0xFF, ((func_game_E0087994_87594(temp_s0, temp_s1) & 0xFF) == 0)) || (temp_v0 = func_game_E0092080_91C80(arg0 & 0x7F, temp_s0, temp_s1), (temp_v0 == -1))) {
+        return -1;
+    }
+    return temp_v0;
+}
+
 extern s32 D_game_E0128500_128100;
 extern s32 D_game_E0128504_128104;
 extern s32 D_game_E012850C_12810C;
