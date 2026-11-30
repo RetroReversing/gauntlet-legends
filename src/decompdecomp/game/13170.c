@@ -27,6 +27,37 @@ extern f32 m2c_fbits;
 #endif
 
 M2C_UNK func_game_E0010CC0_108C0();                            /* extern */
+void func_game_E0013570_13170(f32 *arg0, f32 *arg1) {
+    char *var_a0;
+    char *var_a1;
+    char *var_a2;
+    char *var_v1;
+    f32 temp_fv0;
+    s32 var_a3;
+    s32 var_t0;
+
+    var_a0 = arg0;
+    var_a1 = arg1;
+    var_t0 = 0;
+    do {
+        var_a3 = 0;
+        var_a2 = var_a1;
+        var_v1 = var_a0;
+loop_2:
+        temp_fv0 = *(f32 *)var_v1;
+        var_v1 += 4;
+        var_a3 += 1;
+        *(f32 *)var_a2 = temp_fv0;
+        var_a2 += 4;
+        if (var_a3 < 3) {
+            goto loop_2;
+        }
+        var_a0 += 0xC;
+        var_t0 += 1;
+        var_a1 += 0xC;
+    } while (var_t0 < 4);
+}
+
 void func_game_E00137D0_133D0(f32 *arg0, f32 *arg1, f32 arg2) {
     char *var_a0;
     char *var_a1;
