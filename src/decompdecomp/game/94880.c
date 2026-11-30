@@ -28,6 +28,25 @@ extern f32 m2c_fbits;
 
 s32 func_game_E0097EFC_97AFC();
 s32 func_game_E0099B30_99730();
+extern u8 D_game_E00E6910_E6510[];
+/* Busy-waits until the flag of either of the two 0x1228-byte data banks becomes nonzero. */ void func_game_E0095AC0_956C0(void) {
+    s32 bankIndex;
+    s32 byteOffset;
+
+    do {
+        bankIndex = 0;
+        byteOffset = 0;
+loop_2:
+        if (*(D_game_E00E6910_E6510 + byteOffset) == 0) {
+            bankIndex += 1;
+            byteOffset += 0x1228;
+            if (bankIndex < 2) {
+                goto loop_2;
+            }
+        }
+    } while (bankIndex != 2);
+}
+
 /* Enqueues a DMA request, then sends a blocking message to the given message queue. */ void func_game_E0095C8C_9588C(s32 request, s32 dmaArg, s32 arg2, s32 msgQueue) {
     func_game_E0097EFC_97AFC(dmaArg, request);
     func_game_E0099B30_99730(msgQueue, 0, 1);
