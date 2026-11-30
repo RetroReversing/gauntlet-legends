@@ -78,6 +78,22 @@ M2C_UNK func_game_E0093D14_93914(s32, s32, s32, M2C_UNK, s32); /* extern */
     }
 }
 
+s32 func_game_E00912A4_90EA4();                            /* extern */
+s32 func_game_E00912EC_90EEC();                            /* extern */
+s32 func_game_E0093D14_93914(s32, s32, s32, s32, s32); /* extern */
+void func_game_E008E004_8DC04(s32 channel, s32 id, s32 setParam15, s32 setParam16) {
+    if (gWorkerThreadActive != 0) {
+        func_game_E00912A4_90EA4();
+        if (setParam15 & 0xFF) {
+            func_game_E0093D14_93914(channel & 0xFF, id & 0xFFFF, 0x15, 0, 0);
+        }
+        if (setParam16 & 0xFF) {
+            func_game_E0093D14_93914(channel & 0xFF, id & 0xFFFF, 0x16, 0, 0);
+        }
+        func_game_E00912EC_90EEC();
+    }
+}
+
 void func_game_E008E0A4_8DCA4(s8 arg0) {
     D_game_E0105630_105230 = arg0;
 }
