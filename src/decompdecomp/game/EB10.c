@@ -33,6 +33,11 @@ void func_game_E000F038_EC38(void) {
     func_game_E0099A00_99600(&D_game_E00AE918_AE518, 0, 1);
 }
 
+s32 func_game_E000F170_ED70(s32 arg0) {
+    D_game_E000F554_F154 = arg0;
+    return 0;
+}
+
 void func_game_E000F180_ED80(void) {
     D_game_E000F554_F154 = 0;
 }
