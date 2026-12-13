@@ -57,6 +57,11 @@ s32 func_game_E002DB64_2D764(s32 *arg0, s32 *arg1) {
     return *arg0 - *arg1;
 }
 
+s32 func_game_E002DB74_2D774();
+s32 func_game_E002F5B8_2F1B8(s32 arg0, s32 arg1) {
+    return func_game_E002DB74_2D774(arg0, arg1, 0, 0) != 0;
+}
+
 s32 func_game_E002F7A0_2F3A0();
 void func_game_E002F780_2F380(s32 arg0, s32 arg1) {
     func_game_E002F7A0_2F3A0(arg0, 0, arg1);
