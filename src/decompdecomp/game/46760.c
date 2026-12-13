@@ -142,6 +142,11 @@ void func_game_E006EA18_6E618(void) {
     D_game_E0131C84_131884 = 0;
 }
 
+M2C_UNK func_game_E0072FE0_72BE0(s32, M2C_UNK);                /* extern */
+void func_game_E0072FC0_72BC0(s32 arg0) {
+    func_game_E0072FE0_72BE0(arg0 + 8, 0x1BC);
+}
+
 void func_game_E0073B84_73784(void) {
 
 }
