@@ -51,6 +51,21 @@ f32 func_game_E000F364_EF64(void) {
     return D_game_E01349A4_1345A4;
 }
 
+s32 func_game_E000F370_EF70(f32 arg0, f32 arg1) {
+    f32 var_f12;
+    s32 var_v0;
+
+    var_f12 = arg0 + arg1;
+    if (D_game_E01349A4_1345A4 < arg0) {
+        var_f12 -= 14400.0f;
+    }
+    var_v0 = 1;
+    if (!(var_f12 < D_game_E01349A4_1345A4)) {
+        var_v0 = 0;
+    }
+    return var_v0;
+}
+
 M2C_UNK func_game_E000F3BC_EFBC();                            /* extern */
 extern s8 D_game_E00AE9B0_AE5B0;
 extern s16 D_game_E00AE9B2_AE5B2;
