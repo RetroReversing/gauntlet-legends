@@ -49,6 +49,30 @@ void func_game_E001BE2C_1BA2C(s8 arg0, s8 arg1, s8 arg2) {
     D_game_E0131C02_131802 = arg2;
 }
 
+extern f32 D_game_E00FD180_FCD80;
+extern f32 D_game_E010D7EC_10D3EC;
+extern u8 D_game_E012EC7C_12E87C;
+extern u8 D_game_E012EC7D_12E87D;
+extern u8 D_game_E012EC7E_12E87E;
+extern u8 D_game_E013C178_13BD78;
+extern u8 D_game_E013C179_13BD79;
+extern u8 D_game_E013C17A_13BD7A;
+void func_game_E001C068_1BC68(f32 arg0) {
+    f32 temp_f0;
+
+    if (D_game_E00FD180_FCD80 != 0.0f) {
+        temp_f0 = D_game_E010D7EC_10D3EC + (arg0 / D_game_E00FD180_FCD80);
+        D_game_E010D7EC_10D3EC = temp_f0;
+        if (temp_f0 > 1.0f) {
+            D_game_E010D7EC_10D3EC = 1.0f;
+            D_game_E00FD180_FCD80 = 0.0f;
+            D_game_E012EC7C_12E87C = D_game_E013C178_13BD78;
+            D_game_E012EC7D_12E87D = D_game_E013C179_13BD79;
+            D_game_E012EC7E_12E87E = D_game_E013C17A_13BD7A;
+        }
+    }
+}
+
 extern s32 D_game_E0131C10_131810;
 void func_game_E001C2B8_1BEB8(s32 arg0, s32 arg1, s32 arg2) {
     D_game_E0131C10_131810 = (arg0 << 0x10) | (arg1 << 8) | arg2;
