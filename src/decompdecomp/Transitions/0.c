@@ -58,6 +58,20 @@ s32 func_Transitions_E0815D64_15D64(s32 arg0, u32 arg1) {
     return arg0 == var_v1;
 }
 
+s32 func_Transitions_E0815CBC_15CBC(s32, s32);      /* static */
+s32 func_Transitions_E0815DA8_15DA8(s32 arg0) {
+    s32 var_s0;
+    s32 var_s1;
+
+    var_s1 = 1;
+    var_s0 = 0;
+    do {
+        var_s1 &= -(func_Transitions_E0815CBC_15CBC(arg0, var_s0) != 0);
+        var_s0 += 1;
+    } while (var_s0 < 4);
+    return var_s1;
+}
+
 void func_Transitions_E0816140_16140(void) {
 
 }
