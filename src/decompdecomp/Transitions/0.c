@@ -47,6 +47,17 @@ void func_Transitions_E0810384_10384(s32 arg0) {
     func_8013A0D0(arg0, 0);
 }
 
+s32 func_Transitions_E0815C80_15C80(u32);           /* static */
+s32 func_Transitions_E0815D64_15D64(s32 arg0, u32 arg1) {
+    s32 var_v1;
+
+    var_v1 = -1;
+    if (arg1 < 4U) {
+        var_v1 = func_Transitions_E0815C80_15C80(arg1);
+    }
+    return arg0 == var_v1;
+}
+
 void func_Transitions_E0816140_16140(void) {
 
 }
