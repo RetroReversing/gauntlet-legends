@@ -36,3 +36,11 @@ void func_game_E000F7C8_F3C8(void) {
 s16 func_game_E000F8E8_F4E8(void) {
     return D_game_E00AE9C2_AE5C2;
 }
+
+extern s16 D_game_E00AEA20_AE620;
+extern s16 D_game_E00AEA22_AE622;
+void func_game_E000FABC_F6BC(s32 *arg0, s32 *arg1) {
+    *arg0 = (s32) D_game_E00AEA20_AE620;
+    *arg1 = (s32) D_game_E00AEA22_AE622;
+}
+
