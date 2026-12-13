@@ -43,3 +43,9 @@ void func_game_E001D79C_1D39C(s32 arg0, s32 arg1, s32 arg2) {
 void func_game_E001E184_1DD84(void) {
     func_game_E000408C_3C8C(0x4C4F4B31);
 }
+
+M2C_UNK func_game_E0003BCC_37CC(M2C_UNK, M2C_UNK);            /* extern */
+void func_game_E001E1A4_1DDA4(void) {
+    func_game_E0003BCC_37CC(4, 0x4C4F4B31);
+}
+
