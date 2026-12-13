@@ -26,6 +26,23 @@ extern f32 m2c_fbits;
 #define M2C_OVERFLOW(a) (0)
 #endif
 
+extern s32 D_Tower_E086AD74_AD74;
+extern f32 D_Tower_E086ADBC_ADBC;
+extern f32 D_Tower_E086ADC0_ADC0;
+extern f32 D_Tower_E086ADC4_ADC4;
+extern f32 D_Tower_E086ADC8_ADC8;
+extern f32 D_Tower_E086ADCC_ADCC;
+extern f32 D_Tower_E086ADD0_ADD0;
+extern s32 D_Tower_E086ADE8_ADE8;
+void func_Tower_E0861210_1210(void) {
+    if (D_Tower_E086AD74_AD74 != 0) {
+        D_Tower_E086ADE8_ADE8 = -1;
+        D_Tower_E086ADBC_ADBC = D_Tower_E086ADC8_ADC8;
+        D_Tower_E086ADC0_ADC0 = D_Tower_E086ADCC_ADCC;
+        D_Tower_E086ADC4_ADC4 = D_Tower_E086ADD0_ADD0;
+    }
+}
+
 void func_Tower_E0864E74_4E74(void) {
 
 }
