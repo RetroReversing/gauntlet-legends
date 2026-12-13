@@ -98,3 +98,15 @@ void func_Transitions_E081AB50_1AB50(void) {
     } while (var_s0 < 4);
 }
 
+s32 func_Transitions_E081B780_1B780(s32 arg0) {
+    s32 var_v1;
+
+    var_v1 = 1;
+    if (arg0 & 0x400000) {
+        var_v1 = 3;
+    } else if (arg0 & 0x800000) {
+        var_v1 = 2;
+    }
+    return var_v1;
+}
+
