@@ -147,6 +147,11 @@ void func_game_E0072FC0_72BC0(s32 arg0) {
     func_game_E0072FE0_72BE0(arg0 + 8, 0x1BC);
 }
 
+void func_game_E00737FC_733FC(void) {
+    u8 __repair_frame[32];
+
+}
+
 void func_game_E0073B84_73784(void) {
 
 }
