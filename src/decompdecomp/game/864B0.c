@@ -31,6 +31,15 @@ void func_game_E00868D4_864D4(void) {
     D_game_E00EA06C_E9C6C();
 }
 
+extern u32 D_game_E00A5BE0_A57E0;
+s32 func_game_E00868F8_864F8(void) {
+    u32 temp_lo;
+
+    temp_lo = D_game_E00A5BE0_A57E0 * 0xA8351D63;
+    D_game_E00A5BE0_A57E0 = temp_lo;
+    return (temp_lo >> 6) & 0xFFFF;
+}
+
 void func_game_E0086A68_86668(s32 *arg0) {
     *arg0 <<= 8;
 }
