@@ -57,6 +57,11 @@ void func_Transitions_E081A1E0_1A1E0(s32 arg0, s32 arg1) {
     func_Transitions_E081A1FC_1A1FC(arg0, arg1, 1);
 }
 
+extern u8 D_Transitions_E081B750_1B750;
+s32 func_Transitions_E081A854_1A854(s32 arg0) {
+    return D_Transitions_E081B750_1B750 & arg0;
+}
+
 M2C_UNK func_E0008548();                            /* extern */
 void func_Transitions_E081A884_1A884(void) {
     func_E0008548();
