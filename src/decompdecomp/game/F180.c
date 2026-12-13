@@ -44,3 +44,10 @@ void func_game_E000FABC_F6BC(s32 *arg0, s32 *arg1) {
     *arg1 = (s32) D_game_E00AEA22_AE622;
 }
 
+extern s16 D_game_E00AEA24_AE624;
+extern s16 D_game_E00AEA26_AE626;
+void func_game_E000FBD4_F7D4(s32 *arg0, s32 *arg1) {
+    *arg0 = (s32) D_game_E00AEA24_AE624;
+    *arg1 = (s32) D_game_E00AEA26_AE626;
+}
+
