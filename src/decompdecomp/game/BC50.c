@@ -59,6 +59,11 @@ void func_game_E000CEE0_CAE0(s32 *arg0) {
     *arg0 = 0;
 }
 
+M2C_UNK func_game_E000D850_D450(f32, M2C_UNK, M2C_UNK);       /* extern */
+void func_game_E000DA0C_D60C(f32 arg0) {
+    func_game_E000D850_D450(arg0 * 0.8f, 0, 1);
+}
+
 M2C_UNK func_game_E0085BF4_857F4(s32);                         /* extern */
 void func_game_E000DB54_D754(s32 *arg0) {
     func_game_E0085BF4_857F4((s8 *) arg0 + 0x34);
