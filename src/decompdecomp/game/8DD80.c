@@ -158,3 +158,8 @@ void func_game_E00919A0_915A0(void) {
     D_game_E00E5228_E4E28 = 1;
 }
 
+extern M2C_UNK D_game_E00A6444_A6044;
+M2C_UNK *func_game_E0091A34_91634(void) {
+    return &D_game_E00A6444_A6044;
+}
+
