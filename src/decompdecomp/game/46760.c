@@ -46,6 +46,20 @@ void func_game_E0048C70_48870(void *arg0) {
     func_game_E00300DC_2FCDC(M2C_FIELD(arg0, s32 *, 0x12C), M2C_FIELD(arg0, s32 *, 0x94));
 }
 
+s32 func_game_E004D088_4CC88(s32);                  /* static */
+s32 func_game_E004D0D8_4CCD8(void) {
+    s32 var_s0;
+    s32 var_s1;
+
+    var_s1 = 0;
+    var_s0 = 0;
+    do {
+        var_s1 += func_game_E004D088_4CC88(var_s0) != 0;
+        var_s0 += 1;
+    } while (var_s0 < 4);
+    return var_s1;
+}
+
 s32 func_game_E004D2A8_4CEA8(void) {
     return 0x5F;
 }
