@@ -60,6 +60,13 @@ s32 func_game_E004D0D8_4CCD8(void) {
     return var_s1;
 }
 
+s32 func_game_E004D250_4CE50(s32 arg0) {
+    f32 temp_f0;
+
+    temp_f0 = (f32) (arg0 + 1) / 2.0f;
+    return (s32) (((temp_f0 * temp_f0) + (f32) (arg0 * 3)) * 250.0f);
+}
+
 s32 func_game_E004D2A8_4CEA8(void) {
     return 0x5F;
 }
