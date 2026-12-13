@@ -32,6 +32,14 @@ void func_game_E001D228_1CE28(s32 arg0) {
     func_game_E001D07C_1CC7C(arg0, -1, -1, 0);
 }
 
+s32 func_game_E0026560_26160();
+void func_game_E001D79C_1D39C(s32 arg0, s32 arg1, s32 arg2) {
+    s32 temp_a1;
+
+    temp_a1 = arg1 & 0xFFF;
+    func_game_E0026560_26160(temp_a1 | (arg2 << 0xA), temp_a1);
+}
+
 void func_game_E001E184_1DD84(void) {
     func_game_E000408C_3C8C(0x4C4F4B31);
 }
