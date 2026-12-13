@@ -117,3 +117,8 @@ extern s32 D_game_E012850C_12810C;
   }
 }
 
+extern s8 D_game_E00A6A81_A6681;
+void func_game_E00946B4_942B4(void) {
+    D_game_E00A6A81_A6681 = 0x2A;
+}
+
