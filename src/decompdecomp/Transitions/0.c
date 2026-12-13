@@ -30,6 +30,10 @@ void func_Transitions_E080E6C8_E6C8(void) {
 
 }
 
+s32 func_Transitions_E080F4D4_F4D4(s32 arg0, s32 arg1, s32 arg2) {
+    return arg1 + ((arg0 * arg2) / 255);
+}
+
 void func_Transitions_E080FD54_FD54(void) {
 
 }
