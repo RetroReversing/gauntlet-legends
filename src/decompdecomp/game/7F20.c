@@ -71,6 +71,16 @@ u8 func_game_E00085AC_81AC(void) {
     return D_game_E00AD0C2_ACCC2;
 }
 
+s32 func_game_E000881C_841C(s32 arg0) {
+    s32 var_v0;
+
+    var_v0 = arg0 + 0xFF;
+    if (var_v0 < 0) {
+        var_v0 = arg0 + 0x1FE;
+    }
+    return var_v0 >> 8;
+}
+
 s32 func_game_E00097E4_93E4(void) {
     return 0x200;
 }
