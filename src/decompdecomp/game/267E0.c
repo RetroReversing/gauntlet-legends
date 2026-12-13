@@ -50,3 +50,9 @@ void func_game_E0028160_27D60(void) {
 void func_game_E0029BF4_297F4(void) {
     func_game_E0029794_29394();
 }
+
+M2C_UNK func_game_E002A374_29F74(f32);                         /* extern */
+void func_game_E002A4D0_2A0D0(f32 arg0) {
+    func_game_E002A374_29F74(arg0 + 1.5707964f);
+}
+
