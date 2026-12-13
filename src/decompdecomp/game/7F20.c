@@ -100,6 +100,18 @@ s32 func_game_E0009A28_9628(void) {
     return D_game_E0009D3C_993C;
 }
 
+void func_game_E0008378_7F78(void); /* matched callee */
+M2C_UNK func_game_E000833C_7F3C();                            /* extern */
+s32 func_game_E0009BEC_97EC(s32);                             /* extern */
+s32 func_game_E0009CB8_98B8(s32 arg0) {
+    s32 temp_s0;
+
+    func_game_E000833C_7F3C();
+    temp_s0 = func_game_E0009BEC_97EC(arg0);
+    func_game_E0008378_7F78();
+    return temp_s0;
+}
+
 M2C_UNK func_game_E0009CB8_98B8(s32);                         /* extern */
 void func_game_E0009CF0_98F0(void) {
     s32 var_s0;
