@@ -102,6 +102,15 @@ void func_game_E005B9AC_5B5AC(void) {
 
 }
 
+void func_game_E005DB00_5D700(void *arg0, void *arg1) {
+    M2C_FIELD(arg0, s32 *, 0x12C) = 0;
+    M2C_FIELD(arg0, s32 *, 0x130) = 0;
+    M2C_FIELD(arg0, s32 *, 0x140) = 0;
+    M2C_FIELD(arg0, s32 *, 0x14C) = 0;
+    M2C_FIELD(arg0, s32 *, 0x13C) = 0xF;
+    M2C_FIELD(arg0, s32 *, 0x138) = (s32) M2C_FIELD(arg1, f32 *, 8);
+}
+
 M2C_UNK func_game_E007E2E8_7DEE8();                            /* extern */
 M2C_UNK func_game_E006697C_6657C();                            /* extern */
 M2C_UNK func_game_E007AA80_7A680();                            /* extern */
