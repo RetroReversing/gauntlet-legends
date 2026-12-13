@@ -204,3 +204,24 @@ void func_game_E007A13C_79D3C(s32 arg0) {
     func_game_E007A25C_79E5C(arg0, 5);
 }
 
+s32 func_game_E007F678_7F278(u8);                   /* static */
+s32 func_game_E007FE54_7FA54(u8 *arg0) {
+    s32 temp_v0;
+    s32 var_s1;
+    u8 *var_s0;
+    u8 var_a0;
+
+    var_s0 = arg0;
+    var_a0 = *var_s0;
+    var_s1 = 0;
+    if (var_a0 != 0) {
+        do {
+            var_s0 += 1;
+            temp_v0 = func_game_E007F678_7F278(var_a0);
+            var_a0 = *var_s0;
+            var_s1 += temp_v0;
+        } while (var_a0 != 0);
+    }
+    return var_s1;
+}
+
