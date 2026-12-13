@@ -35,6 +35,16 @@ void func_game_E002A84C_2A44C(s32 arg0) {
     func_game_E002A800_2A400(arg0, 0xE2);
 }
 
+extern s32 D_game_E00EB0E8_EACE8;
+extern s32 D_game_E01305E8_1301E8;
+extern s32 D_game_E0131C80_131880;
+s32 func_game_E002A90C_2A50C(s32 arg0) {
+    D_game_E0131C80_131880 = arg0;
+    D_game_E00EB0E8_EACE8 = arg0;
+    D_game_E01305E8_1301E8 = arg0 + 0x1000;
+    return 0;
+}
+
 extern s32 D_game_E00F884C_F844C;
 extern s32 D_game_E0134EE4_134AE4;
 s32 func_game_E002A930_2A530(s32 arg0) {
