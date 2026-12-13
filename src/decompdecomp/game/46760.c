@@ -39,6 +39,13 @@ s32 func_game_E0047C68_47868(void *arg0, s32 arg1) {
     return (s32) M2C_FIELD(arg0, u8 *, 0x17F) >= arg1;
 }
 
+M2C_UNK func_game_E002F708_2F308(s32);                         /* extern */
+M2C_UNK func_game_E00300DC_2FCDC(s32, s32);                    /* extern */
+void func_game_E0048C70_48870(void *arg0) {
+    func_game_E002F708_2F308(M2C_FIELD(arg0, s32 *, 0x12C));
+    func_game_E00300DC_2FCDC(M2C_FIELD(arg0, s32 *, 0x12C), M2C_FIELD(arg0, s32 *, 0x94));
+}
+
 s32 func_game_E004D2A8_4CEA8(void) {
     return 0x5F;
 }
