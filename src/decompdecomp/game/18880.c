@@ -49,3 +49,8 @@ void func_game_E001BE2C_1BA2C(s8 arg0, s8 arg1, s8 arg2) {
     D_game_E0131C02_131802 = arg2;
 }
 
+extern s32 D_game_E0131C10_131810;
+void func_game_E001C2B8_1BEB8(s32 arg0, s32 arg1, s32 arg2) {
+    D_game_E0131C10_131810 = (arg0 << 0x10) | (arg1 << 8) | arg2;
+}
+
