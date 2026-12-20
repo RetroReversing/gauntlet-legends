@@ -65,6 +65,27 @@ s32 func_game_E0047C68_47868(void *arg0, s32 arg1) {
     return (s32) M2C_FIELD(arg0, u8 *, 0x17F) >= arg1;
 }
 
+s32 func_game_E0048998_48598(void *arg0) {
+    M2C_UNK func_game_E0047E6C_47A6C(void *);
+    M2C_UNK func_game_E0048158_47D58(void *, M2C_UNK);
+    s32 func_game_E00612A4_60EA4(s32, s32);
+    M2C_UNK func_game_E0065560_65160(s32, s32);
+    extern s32 D_game_E00C5BEC_C57EC;
+    M2C_FIELD(arg0, s16 *, 0x1A0) = 0;
+    if (func_game_E00612A4_60EA4(M2C_FIELD(arg0, s32 *, 0xE4), -((M2C_FIELD(arg0, s32 *, 8) & 0x40000000) == 0) & 0x80E6) != 0) {
+        func_game_E0048158_47D58(arg0, 0);
+    }
+    if (D_game_E00C5BEC_C57EC != 0) {
+        func_game_E0065560_65160(D_game_E00C5BEC_C57EC, D_game_E00C5BEC_C57EC);
+        D_game_E00C5BEC_C57EC = 0;
+    }
+    M2C_FIELD(arg0, s32 *, 0x98) = 0;
+    M2C_FIELD(arg0, s32 *, 0x9C) = 0;
+    M2C_FIELD(arg0, s32 *, 0xA0) = 0;
+    func_game_E0047E6C_47A6C(arg0);
+    return 0;
+}
+
 f32 func_game_E0048ACC_486CC(void *arg0, f32 arg1) {
     M2C_UNK func_game_E00135B8_131B8(M2C_UNK *, s32);
     M2C_UNK func_game_E0013A70_13670(f32, s32);
