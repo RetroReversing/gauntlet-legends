@@ -71,6 +71,26 @@ void func_Boss_E0885870_5870(void) {
     D_Boss_E088E514_E514 = 0;
 }
 
+void func_Boss_E0885FA4_5FA4(void) {
+    extern s32 D_Boss_E088FC44_FC44;
+    extern M2C_UNK D_E00FD190;
+    M2C_UNK *var_a0;
+    s32 var_a1;
+    s32 var_v1;
+    u8 temp_v0;
+
+    var_a1 = 0;
+    var_a0 = &D_E00FD190;
+    var_v1 = 3;
+    do {
+        temp_v0 = M2C_FIELD(var_a0, u8 *, 0x173);
+        var_v1 -= 1;
+        var_a0 += 124;
+        var_a1 += (u32) (temp_v0 - 4) < 2U;
+    } while (var_v1 >= 0);
+    D_Boss_E088FC44_FC44 = var_a1;
+}
+
 extern s32 D_Boss_E088FC5C_FC5C;
 void func_Boss_E0885FDC_5FDC(void) {
     char *var_v0;
