@@ -92,3 +92,17 @@ void func_Tower_E0867364_7364(void) {
 
 }
 
+void func_Tower_E0869494_9494(f32 arg0) {
+    M2C_UNK func_Tower_E0860D1C_D1C(f32);
+    M2C_UNK func_Tower_E08612E0_12E0(f32);
+    M2C_UNK func_Tower_E08641C4_41C4();
+    M2C_UNK func_Tower_E0864914_4914(f32);
+    extern s32 D_E0045C7C;
+    func_Tower_E08641C4_41C4();
+    func_Tower_E0864914_4914(arg0);
+    if (D_E0045C7C == 0x11) {
+        func_Tower_E08612E0_12E0(arg0);
+        func_Tower_E0860D1C_D1C(arg0);
+    }
+}
+
