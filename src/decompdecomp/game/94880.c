@@ -47,6 +47,44 @@ loop_2:
     } while (bankIndex != 2);
 }
 
+extern s8 D_game_E00A6A90_A6690;
+extern u8 D_game_E00A6A91_A6691, D_game_E00E6910_E6510[];
+extern s32 D_game_E00E7B6C_E776C, D_game_E00E7B74_E7774[], D_game_E00E7B7C_E777C, D_game_E0134EF4_134AF4;
+extern void (*D_game_E00EA06C_E9C6C)(s32);
+void func_game_E0094FF0_94BF0();
+void func_game_E00912A4_90EA4(void);
+void func_game_E0097D98_97998();
+void func_game_E00912EC_90EEC();
+void func_game_E0095B00_95700(s32 slot, s32 expectedSlot) {
+    s32 pass, bankIndex, slotOffset;
+    s32 *bankPtr;
+
+    for (pass = 0; pass < 2; pass++) {
+        func_game_E0094FF0_94BF0(pass, expectedSlot);
+        expectedSlot = 2;
+    }
+again:
+    slot = 0;
+    slotOffset = 0;
+scan:
+    if (D_game_E00E6910_E6510[slotOffset]) goto checked;
+    slot++;
+    slotOffset += 0x1228;
+    if (slot < 2) goto scan;
+checked:
+    if (slot != expectedSlot) goto again;
+    D_game_E00A6A90_A6690 = 0;
+    func_game_E00912A4_90EA4();
+    D_game_E0134EF4_134AF4 = 0;
+    func_game_E0097D98_97998();
+    func_game_E00912EC_90EEC();
+    if (D_game_E00E7B6C_E776C && D_game_E00A6A91_A6691) D_game_E00EA06C_E9C6C(D_game_E00E7B6C_E776C);
+    if (D_game_E00E7B7C_E777C & 1) {
+        bankPtr = D_game_E00E7B74_E7774;
+        for (bankIndex = 0; bankIndex < 2; bankIndex++) D_game_E00EA06C_E9C6C(*bankPtr++);
+    }
+}
+
 /* Enqueues a DMA request, then sends a blocking message to the given message queue. */ void func_game_E0095C8C_9588C(s32 request, s32 dmaArg, s32 arg2, s32 msgQueue) {
     func_game_E0097EFC_97AFC(dmaArg, request);
     func_game_E0099B30_99730(msgQueue, 0, 1);
