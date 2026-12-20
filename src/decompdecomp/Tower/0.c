@@ -49,6 +49,20 @@ void func_Tower_E0860154_154(void) {
     } while (var_a1 < 4);
 }
 
+void func_Tower_E0860CA4_CA4(s32 arg0) {
+    M2C_UNK func_E002F708(void *, s32);
+    extern s32 D_Tower_E086ADA8_ADA8;
+    if (arg0 == 0x52454459) {
+        D_Tower_E086ADA8_ADA8 = 1;
+    } else {
+        D_Tower_E086ADA8_ADA8 = 0;
+    }
+    func_E002F708(D_Tower_E086AD74_AD74, arg0);
+    if (D_Tower_E086ADA8_ADA8 == 0) {
+        M2C_FIELD(D_Tower_E086AD74_AD74, s32 *, 0x10) = (s32) ((M2C_FIELD(D_Tower_E086AD74_AD74, s32 *, 0x10) & 0xFFFEFFFF) | 0x20000);
+    }
+}
+
 void func_Tower_E0861210_1210(void) {
     if (D_Tower_E086AD74_AD74 != 0) {
         D_Tower_E086ADE8_ADE8 = -1;
