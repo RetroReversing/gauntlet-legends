@@ -106,6 +106,15 @@ void func_game_E008E0B0_8DCB0(void) {
     }
 }
 
+void func_game_E008E0D8_8DCD8(void) {
+    M2C_UNK func_game_E0091858_91458();
+    if (D_game_E00A6A80_A6680 != 0) {
+        func_game_E00912A4_90EA4();
+        func_game_E0091858_91458();
+        func_game_E00912EC_90EEC();
+    }
+}
+
 void func_game_E008E15C_8DD5C(void) {
     func_game_E00919A0_915A0();
 }
