@@ -39,6 +39,11 @@ void func_game_E000A9E0_A5E0(s32 arg0) {
     func_game_E000A8CC_A4CC(&D_game_E00AD4C0_AD0C0, arg0);
 }
 
+s32 func_game_E00024C8_20C8();
+void func_game_E000AA04_A604(s32 arg0, s32 *arg1) {
+    func_game_E00024C8_20C8(arg0, *arg1 + 0x14);
+}
+
 void func_game_E000AE60_AA60(s32 arg0, s32 arg1, s32 arg2) {
     M2C_UNK func_game_E00990B0_98CB0(s32, s32);
     M2C_UNK func_game_E0099470_99070(s32, s32);
