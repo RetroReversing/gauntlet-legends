@@ -32,3 +32,13 @@ void func_game_E0016B40_16740(s32 arg0, s32 arg1) {
     D_game_E00AED30_AE930 = arg0;
     D_game_E00AED34_AE934 = arg1;
 }
+
+s32 func_game_E00189C0_185C0();
+s32 func_game_E0018C20_18820(s32 arg0, s32 arg1) {
+    s32 sp18;
+
+    sp18 = 0;
+    func_game_E00189C0_185C0(arg0, arg1, 0x7FFF, &sp18, 0);
+    return sp18 & ((s32) ~sp18 >> 0x1F);
+}
+
