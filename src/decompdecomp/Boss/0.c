@@ -90,6 +90,16 @@ void func_Boss_E0881408_1408(void *arg0) {
     M2C_FIELD(arg0, s16 *, 0x1C0) = var_v1;
 }
 
+void func_Boss_E08819B8_19B8(s32 arg0, void *arg1) {
+    s32 temp_v0;
+
+    temp_v0 = arg0 * 0x1F0;
+    M2C_FIELD(arg1, f32 *, 0) = (f32) M2C_FIELD(M2C_FIELD((temp_v0 + 0xE0100000), M2C_UNK **, -0x2DAC), f32 *, 0x24);
+    M2C_FIELD(arg1, f32 *, 4) = (f32) M2C_FIELD(M2C_FIELD((temp_v0 + 0xE0100000), M2C_UNK **, -0x2DAC), f32 *, 0x28);
+    M2C_FIELD(arg1, f32 *, 8) = (f32) M2C_FIELD(M2C_FIELD((temp_v0 + 0xE0100000), M2C_UNK **, -0x2DAC), f32 *, 0x2C);
+    M2C_FIELD(arg1, f32 *, 4) = (f32) (M2C_FIELD(arg1, f32 *, 4) + 4.0f);
+}
+
 s32 func_Boss_E0881A18_1A18(void) {
     return 0x1E;
 }
