@@ -26,6 +26,31 @@ extern f32 m2c_fbits;
 #define M2C_OVERFLOW(a) (0)
 #endif
 
+void func_game_E0002850_2450(s32 arg0) {
+    M2C_UNK func_game_E0003650_3250();
+    M2C_UNK func_game_E0010020_FC20(M2C_UNK);
+    M2C_UNK func_game_E0010184_FD84(M2C_UNK, M2C_UNK (*)(), s32);
+    M2C_UNK func_game_E00990B0_98CB0(s32, M2C_UNK);
+    M2C_UNK func_game_E0099160_98D60(s32, M2C_UNK);
+    M2C_UNK func_game_E0099470_99070(s32, M2C_UNK);
+    M2C_UNK func_game_E00996B0_992B0();
+    M2C_UNK func_game_E0002900_2500();
+    extern s32 D_game_E0099424_99024;
+    extern M2C_UNK func_game_E0099420_99020;
+    s32 temp_s0;
+
+    temp_s0 = (s32) &func_game_E0099420_99020 & ~0x1F;
+    func_game_E00990B0_98CB0(temp_s0, 0x40);
+    func_game_E0099160_98D60(temp_s0, 0x40);
+    D_game_E0099424_99024 = (D_game_E0099424_99024 & ~0xFF) | 0x1D;
+    func_game_E0099470_99070(temp_s0, 0x40);
+    func_game_E0099160_98D60(temp_s0, 0x40);
+    func_game_E00996B0_992B0();
+    func_game_E0003650_3250();
+    func_game_E0010020_FC20(2);
+    func_game_E0010184_FD84(1, func_game_E0002900_2500, arg0);
+}
+
 void func_game_E0003628_3228(void) {
 
 }
