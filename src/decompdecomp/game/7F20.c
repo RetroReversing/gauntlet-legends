@@ -51,6 +51,19 @@ s32 func_game_E0008408_8008(void) {
     return D_game_E00AD0D8_ACCD8;
 }
 
+M2C_UNK func_game_E0008414_8014(s32, s32);                    /* extern */
+void func_game_E000843C_803C(s32 arg0) {
+    s32 var_a0;
+    s32 var_s0;
+
+    var_s0 = 0;
+    do {
+        func_game_E0008414_8014((var_s0), arg0);
+        var_s0 += 1;
+        
+    } while (var_s0 < 5);
+}
+
 M2C_UNK func_game_E0008414_8014(M2C_UNK, s32);                /* extern */
 void func_game_E0008484_8084(s32 arg0) {
     func_game_E0008414_8014(4, arg0);
