@@ -106,6 +106,23 @@ void func_Transitions_E0810384_10384(s32 arg0) {
     func_8013A0D0(arg0, 0);
 }
 
+void func_Transitions_E081299C_1299C(void *arg0, M2C_UNK arg1, M2C_UNK arg2, M2C_UNK arg3) {
+    s32 func_Transitions_E080FD90_FD90(u8);
+    M2C_UNK func_Transitions_E08128A8_128A8(void *, s32);
+    M2C_UNK func_Transitions_E08128D8_128D8(void *, M2C_UNK, s32);
+    s32 func_Transitions_E081BAE8_1BAE8(s32, M2C_UNK, M2C_UNK, M2C_UNK, s32, s32, s32);
+    s32 temp_s0;
+    s32 temp_s1;
+    s32 temp_v0;
+
+    temp_v0 = func_Transitions_E080FD90_FD90(M2C_FIELD(M2C_FIELD(arg0, M2C_UNK **, 8), u8 *, 3));
+    temp_s1 = func_Transitions_E081BAE8_1BAE8(temp_v0, arg1, arg2, arg3, 1, 1, 0);
+    temp_s0 = func_Transitions_E081BAE8_1BAE8(temp_v0, arg1, arg2, arg3, -1, 1, 0);
+    func_Transitions_E08128D8_128D8(M2C_FIELD(arg0, M2C_UNK **, 8), 0xE, temp_s1);
+    func_Transitions_E08128D8_128D8(M2C_FIELD(arg0, M2C_UNK **, 8), 0xF, temp_s0);
+    func_Transitions_E08128A8_128A8(arg0, (temp_s1 != 0) | (temp_s0 != 0));
+}
+
 void func_Transitions_E0812A84_12A84(s32 arg0) {
     M2C_UNK func_Transitions_E0812934_12934(s32, s32, M2C_UNK);
     s32 var_s0;
