@@ -42,6 +42,18 @@ void func_game_E000F180_ED80(void) {
     D_game_E000F554_F154 = 0;
 }
 
+s32 func_game_E000F18C_ED8C(s32 arg0) {
+    M2C_UNK func_game_E0002640_2240(s32, M2C_UNK, s32);
+    s32 func_game_E0003970_3570(s32, M2C_UNK, M2C_UNK);
+    s32 temp_s1;
+    s32 temp_v0;
+
+    temp_s1 = (arg0 + 0x1F) & ~0x1F;
+    temp_v0 = func_game_E0003970_3570(temp_s1, 1, 0x20);
+    func_game_E0002640_2240(temp_v0, 0, temp_s1);
+    return (temp_v0 & 0xFFFFFF) | 0x80000000;
+}
+
 void func_game_E000F1F4_EDF4(void) {
 
 }
