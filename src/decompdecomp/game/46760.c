@@ -230,6 +230,12 @@ void func_game_E0072FC0_72BC0(s32 arg0) {
     func_game_E0072FE0_72BE0(arg0 + 8, 0x1BC);
 }
 
+void func_game_E0073320_72F20(void) {
+    M2C_UNK func_game_E0002640_2240(M2C_UNK *, M2C_UNK, M2C_UNK);
+    extern M2C_UNK D_game_E01303C8_12FFC8;
+    func_game_E0002640_2240(&D_game_E01303C8_12FFC8, 0, 0x54);
+}
+
 void func_game_E00737FC_733FC(void) {
     u8 __repair_frame[32];
 
