@@ -26,6 +26,19 @@ extern f32 m2c_fbits;
 #define M2C_OVERFLOW(a) (0)
 #endif
 
+s32 func_Boss_E0880438_438(void *arg0, u8 *arg1) {
+    s32 func_E002E664(s32);
+    s32 temp_a0;
+    s32 var_v1;
+
+    temp_a0 = M2C_FIELD(arg0, s32 *, 0xF4);
+    var_v1 = -1;
+    if ((temp_a0 != 0) && (*arg1 != 0)) {
+        var_v1 = func_E002E664(temp_a0 + 4);
+    }
+    return var_v1;
+}
+
 void func_Boss_E0880AEC_AEC(void) {
     M2C_UNK func_Boss_E0880A18_A18(M2C_UNK, M2C_UNK);
     M2C_UNK func_Boss_E0880AAC_AAC();
