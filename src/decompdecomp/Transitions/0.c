@@ -57,6 +57,11 @@ void func_Transitions_E0810384_10384(s32 arg0) {
     func_8013A0D0(arg0, 0);
 }
 
+void func_Transitions_E0815D44_15D44(s32 arg0) {
+    M2C_UNK func_Transitions_E0815C94_15C94(M2C_UNK, s32);
+    func_Transitions_E0815C94_15C94(-1, arg0);
+}
+
 s32 func_Transitions_E0815C80_15C80(u32);           /* static */
 s32 func_Transitions_E0815D64_15D64(s32 arg0, u32 arg1) {
     s32 var_v1;
