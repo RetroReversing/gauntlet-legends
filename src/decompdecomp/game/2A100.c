@@ -27,6 +27,11 @@ extern f32 m2c_fbits;
 #endif
 
 M2C_UNK func_game_E002A800_2A400(s32, M2C_UNK);                     /* extern */
+void func_game_E002A5AC_2A1AC(s32, s32, s32, s32, s32); /* matched callee */
+void func_game_E002A58C_2A18C(s32 arg0, s32 arg1, s32 arg2, s32 arg3) {
+    func_game_E002A5AC_2A1AC(arg0, arg1, arg2, arg3, -1);
+}
+
 void func_game_E002A830_2A430(s32 arg0) {
     func_game_E002A800_2A400(arg0, 0xFC);
 }
