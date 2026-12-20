@@ -37,6 +37,13 @@ s16 func_game_E000F8E8_F4E8(void) {
     return D_game_E00AE9C2_AE5C2;
 }
 
+M2C_UNK func_8002C3E0();                            /* extern */
+extern s16 D_game_E00AEA28_AE628;
+void func_game_E000FA9C_F69C(s16 arg0) {
+    D_game_E00AEA28_AE628 = arg0;
+    func_8002C3E0();
+}
+
 extern s16 D_game_E00AEA20_AE620;
 extern s16 D_game_E00AEA22_AE622;
 void func_game_E000FABC_F6BC(s32 *arg0, s32 *arg1) {
