@@ -127,6 +127,18 @@ void func_game_E00547F0_543F0(void) {
     } while (var_s0 < 4);
 }
 
+extern s32 D_game_E00C6BF0_C67F0[];
+s32 func_game_E0055FA0_55BA0(u32 i) {
+    s32 r;
+
+    if (i < 4) {
+        r = D_game_E00C6BF0_C67F0[i];
+    } else {
+        r = 0;
+    }
+    return r;
+}
+
 M2C_UNK func_game_E0016668_16268(s32);                         /* extern */
 extern s32 D_game_E00C6C24_C6824;
 extern s32 D_game_E00C6C2C_C682C;
