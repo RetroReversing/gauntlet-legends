@@ -43,6 +43,24 @@ s32 func_Transitions_E08014F8_14F8(void *arg0, s32 arg1) {
     return var_a2;
 }
 
+void func_Transitions_E080E640_E640(void *arg0, void *arg1) {
+    M2C_UNK func_Transitions_E080DFB0_DFB0(void *, M2C_UNK, s32);
+    M2C_UNK func_Transitions_E080E1CC_E1CC(void *, s32, s32);
+    M2C_UNK func_Transitions_E080E350_E350(void *, s32, M2C_UNK);
+    s32 var_s0;
+
+    if (M2C_FIELD(arg1, s32 *, 0x18) == M2C_FIELD(arg0, s32 *, 0x40)) {
+        M2C_FIELD(arg1, u8 *, 0xA2) = (u8) M2C_FIELD(arg1, u8 *, 0xA0);
+    }
+    func_Transitions_E080DFB0_DFB0(arg1, 0, M2C_FIELD(arg0, s32 *, 0x28));
+    var_s0 = 0;
+    func_Transitions_E080E1CC_E1CC(arg1, M2C_FIELD(arg0, s32 *, 0x34), M2C_FIELD(arg0, s32 *, 0x38));
+    do {
+        func_Transitions_E080E350_E350(arg1, var_s0, 0);
+        var_s0 += 1;
+    } while (var_s0 < 3);
+}
+
 void func_Transitions_E080E6C8_E6C8(void) {
 
 }
