@@ -56,3 +56,17 @@ void func_game_E0004560_4160(s32 arg0, s32 arg1, s32 arg2) {
     D_802786D4(arg0, arg1, arg2, 1);
 }
 
+s32 func_game_E0006E80_6A80(void) {
+    s32 func_game_E0006ED4_6AD4();
+    extern s32 D_game_E0007648_7248;
+    extern void *D_game_E00FD04C_FCC4C;
+    if (D_game_E0007648_7248 == 0) {
+        if (!(M2C_FIELD(D_game_E00FD04C_FCC4C, s32 *, 0x16DC0) & 0x10)) {
+            return func_game_E0006ED4_6AD4();
+        }
+        /* Duplicate return node #4. Try simplifying control flow for better match */
+        return 0;
+    }
+    return 0;
+}
+
