@@ -34,6 +34,21 @@ extern f32 D_Tower_E086ADC8_ADC8;
 extern f32 D_Tower_E086ADCC_ADCC;
 extern f32 D_Tower_E086ADD0_ADD0;
 extern s32 D_Tower_E086ADE8_ADE8;
+void func_Tower_E0860154_154(void) {
+    extern s8 D_E00FD303;
+    s32 var_a1;
+    s8 temp_v0;
+
+    var_a1 = 0;
+    do {
+        temp_v0 = *((s8 *)((u8 *)&D_E00FD303 + var_a1 * 496));
+        if ((temp_v0 != 0) & (temp_v0 != 6)) {
+            *((s8 *)((u8 *)&D_E00FD303 + var_a1 * 496)) = 4;
+        }
+        var_a1 += 1;
+    } while (var_a1 < 4);
+}
+
 void func_Tower_E0861210_1210(void) {
     if (D_Tower_E086AD74_AD74 != 0) {
         D_Tower_E086ADE8_ADE8 = -1;
