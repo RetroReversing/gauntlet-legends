@@ -85,6 +85,12 @@ s32 func_game_E004DE3C_4DA3C(s32 arg0) {
     return var_s1;
 }
 
+extern char stream_state[];
+s32 func_game_E004E394_4DF94(void);
+void func_game_E004E3F8_4DFF8(void) {
+    *(s32 *)(stream_state + 0x6C5E) = func_game_E004E394_4DF94();
+}
+
 extern s32 D_game_E004EFC4_4EBC4;
 s32 func_game_E004E448_4E048(void) {
     return D_game_E004EFC4_4EBC4;
