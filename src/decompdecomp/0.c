@@ -99,6 +99,20 @@ void func_Boss_E0882F88_2F88(void *arg0) {
     M2C_FIELD(arg0, s16 *, 0xD2) = -1;
 }
 
+void func_Boss_E0884988_4988(void *arg0) {
+    f32 temp_f2;
+
+    temp_f2 = M2C_FIELD(arg0, f32 *, 0x1E4);
+    if ((temp_f2 > 0.0f) && ((*(f32 *)0xE013C174 - temp_f2) > 3.0f)) {
+        M2C_FIELD(arg0, f32 *, 0x1D0) = 0.0f;
+        M2C_FIELD(arg0, s32 *, 0x1D4) = 0;
+        M2C_FIELD(arg0, f32 *, 0x1E4) = 0.0f;
+        M2C_FIELD(arg0, f32 *, 0x1D8) = 0.0f;
+        M2C_FIELD(arg0, f32 *, 0x1DC) = 0.0f;
+        M2C_FIELD(arg0, f32 *, 0x1E0) = 0.0f;
+    }
+}
+
 void func_Boss_E0885870_5870(void) {
     extern s32 D_Boss_E088E514_E514;
     D_Boss_E088E514_E514 = 0;
