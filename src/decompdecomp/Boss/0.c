@@ -75,6 +75,21 @@ void func_Boss_E0880BA4_BA4(void *arg0) {
     M2C_FIELD(arg0, s32 *, 0xC) = 0;
 }
 
+void func_Boss_E0881408_1408(void *arg0) {
+    s16 func_Boss_E08887B8_87B8(void *, s16, s16, s16, s32, s32, f32);
+    s16 var_v1;
+    u32 temp_t0;
+    void *temp_a0;
+
+    temp_a0 = M2C_FIELD(arg0, M2C_UNK **, 0);
+    temp_t0 = M2C_FIELD(temp_a0, u32 *, 0x84);
+    var_v1 = -1;
+    if (temp_t0 & 4) {
+        var_v1 = func_Boss_E08887B8_87B8(temp_a0 + 4, M2C_FIELD(temp_a0, s16 *, 0xC4), M2C_FIELD(temp_a0, s16 *, 0xC6), M2C_FIELD(temp_a0, s16 *, 0xC8), (s32) M2C_FIELD(temp_a0, s16 *, 0xCA), (temp_t0 >> 3) & 1, M2C_FIELD(arg0, f32 *, 0x1CC));
+    }
+    M2C_FIELD(arg0, s16 *, 0x1C0) = var_v1;
+}
+
 s32 func_Boss_E0881A18_1A18(void) {
     return 0x1E;
 }
