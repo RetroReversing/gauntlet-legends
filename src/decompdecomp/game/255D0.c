@@ -51,3 +51,20 @@ void func_game_E00264E0_260E0(void) {
     func_game_E0002640_2240(&D_game_E00AF588_AF188, 0, 0xF0);
 }
 
+extern u32 D_game_E00AF1C8_AEDC8;
+extern s32 D_game_E00AF498_AF098;
+extern s32 D_game_E00AF588_AF188;
+void func_game_E0026B74_26774(s32 arg0) {
+    s32 var_a3;
+
+    var_a3 = 0;
+    do {
+        if (((u32) *(&D_game_E00AF1C8_AEDC8 + var_a3) >> 0xA) == arg0) {
+            *(&D_game_E00AF1C8_AEDC8 + var_a3) = -1U;
+            *(&D_game_E00AF498_AF098 + var_a3) = 0;
+            *(&D_game_E00AF588_AF188 + var_a3) = 0;
+        }
+        var_a3 += 1;
+    } while (var_a3 < 0x3C);
+}
+
