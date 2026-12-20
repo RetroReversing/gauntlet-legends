@@ -28,6 +28,18 @@ extern f32 m2c_fbits;
 
 s32 func_game_E000449C_409C();
 M2C_UNK func_game_E0003CF8_38F8(M2C_UNK, s32, M2C_UNK);       /* extern */
+s32 func_game_E0003970_3570(s32 arg0, M2C_UNK arg1, s32 arg2) {
+    s32 func_game_E000395C_355C(s32);
+    s32 func_game_E00039C4_35C4(s32, M2C_UNK);
+    s32 temp_s0;
+    s32 temp_s0_2;
+
+    temp_s0_2 = func_game_E000395C_355C(arg2);
+    temp_s0 = func_game_E00039C4_35C4(arg0, arg1);
+    func_game_E000395C_355C(temp_s0_2);
+    return temp_s0;
+}
+
 void func_game_E000408C_3C8C(s32 arg0) {
     func_game_E0003CF8_38F8(4, arg0, 0);
 }
