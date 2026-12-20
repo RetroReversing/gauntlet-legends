@@ -75,6 +75,15 @@ void func_Boss_E0888CAC_8CAC(void) {
     D_Boss_E088F940_F940 = 0;
 }
 
+extern f32 D_Boss_E088F990_F990;
+extern f32 D_Boss_E088F994_F994;
+extern f32 D_Boss_E088F998_F998;
+void func_Boss_E0889850_9850(void *arg0) {
+    D_Boss_E088F990_F990 = M2C_FIELD(arg0, f32 *, 0);
+    D_Boss_E088F994_F994 = M2C_FIELD(arg0, f32 *, 4);
+    D_Boss_E088F998_F998 = M2C_FIELD(arg0, f32 *, 8);
+}
+
 M2C_UNK func_E007DE28(M2C_UNK);       /* extern */
 void func_Boss_E0889F9C_9F9C(void) {
     func_E007DE28(1);
