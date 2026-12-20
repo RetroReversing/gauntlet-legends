@@ -204,6 +204,23 @@ void func_game_E00147A0_143A0(void *arg0, void *arg1, void *arg2) {
     M2C_FIELD(arg2, f32 *, 8) = (f32) ((2.0f * M2C_FIELD(arg1, f32 *, 8) * temp_f6) + M2C_FIELD(arg0, f32 *, 8));
 }
 
+f32 func_game_E00149D8_145D8(f32 arg0) {
+    f32 var_fv0;
+
+    var_fv0 = arg0;
+    if (var_fv0 > 3.1415927f) {
+        do {
+            var_fv0 -= 6.2831855f;
+        } while (var_fv0 > 3.1415927f);
+    }
+    if (var_fv0 <= -3.1415927f) {
+        do {
+            var_fv0 += 6.2831855f;
+        } while (var_fv0 <= -3.1415927f);
+    }
+    return var_fv0;
+}
+
 void func_game_E001515C_14D5C(void) {
     func_game_E0010CC0_108C0();
 }
