@@ -165,3 +165,67 @@ void func_game_E00147A0_143A0(void *arg0, void *arg1, void *arg2) {
 void func_game_E001515C_14D5C(void) {
     func_game_E0010CC0_108C0();
 }
+
+f32 func_game_E0015178_14D78(f32 arg0, f32 arg1) {
+    f32 var_f0;
+    f32 var_f0_2;
+    f32 var_f0_3;
+    f32 var_f12;
+    f32 var_f14;
+    f32 var_f2;
+
+    var_f14 = arg1;
+    var_f0 = arg0;
+    if (var_f0 < 0.0f) {
+        var_f0 = -var_f0;
+    }
+    if (var_f14 < 0.0f) {
+        var_f14 = -var_f14;
+    }
+    if (var_f0 < 0.0001f) {
+        return var_f14;
+    }
+    if (!(var_f14 < 0.0001f)) {
+        var_f2 = var_f0;
+        if (var_f14 <= var_f0) {
+            var_f12 = var_f14;
+        } else {
+            var_f2 = var_f14;
+            var_f12 = var_f0;
+        }
+        if (var_f12 <= (var_f2 * 0.5f)) {
+            if (var_f12 <= (var_f2 * 0.25f)) {
+                var_f0_2 = 0.124f;
+                if (var_f12 <= (var_f2 * 0.125f)) {
+                    var_f0_3 = var_f12 * 0.064f;
+                } else {
+                    goto block_21;
+                }
+            } else {
+                var_f0_2 = 0.236f;
+                if (var_f12 <= (var_f2 * 0.375f)) {
+                    var_f0_3 = var_f12 * 0.181f;
+                } else {
+                    goto block_21;
+                }
+            }
+        } else if (var_f12 <= (var_f2 * 0.75f)) {
+            var_f0_2 = 0.333f;
+            if (var_f12 <= (var_f2 * 0.625f)) {
+                var_f0_3 = var_f12 * 0.287f;
+            } else {
+                goto block_21;
+            }
+        } else {
+            var_f0_2 = 0.414f;
+            if (var_f12 <= (var_f2 * 0.875f)) {
+                var_f0_2 = 0.376f;
+            }
+block_21:
+            var_f0_3 = var_f12 * var_f0_2;
+        }
+        var_f0 = var_f2 + var_f0_3;
+    }
+    return var_f0;
+}
+
