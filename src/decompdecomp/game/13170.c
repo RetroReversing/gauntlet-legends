@@ -140,6 +140,40 @@ loop_2:
     } while (var_t0 < 3);
 }
 
+void func_game_E0013820_13420(f32 *arg0, f32 *arg1, f32 *arg2) {
+    char *var_a0;
+    char *var_a1;
+    char *var_a3;
+    char *var_t0;
+    char *var_v1;
+    f32 temp_fv0;
+    s32 var_t1;
+    s32 var_t2;
+
+    var_a0 = arg0;
+    var_a1 = arg1;
+    var_t2 = 0;
+    do {
+        var_t1 = 0;
+        var_t0 = var_a1;
+        var_a3 = arg2;
+        var_v1 = var_a0;
+loop_2:
+        temp_fv0 = *(f32 *)var_v1 * *(f32 *)var_a3;
+        var_a3 += 4;
+        var_v1 += 4;
+        var_t1 += 1;
+        *(f32 *)var_t0 = temp_fv0;
+        var_t0 += 4;
+        if (var_t1 < 3) {
+            goto loop_2;
+        }
+        var_a0 += 0xC;
+        var_t2 += 1;
+        var_a1 += 0xC;
+    } while (var_t2 < 3);
+}
+
 f32 func_game_E001471C_1431C(void *arg0) {
     f32 func_game_E0015178_14D78(f32, f32);
     f32 temp_f0;
