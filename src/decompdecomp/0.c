@@ -39,6 +39,16 @@ s32 func_Boss_E0880438_438(void *arg0, u8 *arg1) {
     return var_v1;
 }
 
+s32 func_Boss_E0880474_474(void *arg0, s32 arg1, s32 arg2) {
+    s32 func_E002E740(s32);
+    s32 var_v0;
+
+    if ((arg1 < 0) || (var_v0 = func_E002E740(M2C_FIELD(arg0, s32 *, 0x74)), (var_v0 == 0))) {
+        var_v0 = arg2;
+    }
+    return var_v0;
+}
+
 void func_Boss_E0880AEC_AEC(void) {
     M2C_UNK func_Boss_E0880A18_A18(M2C_UNK, M2C_UNK);
     M2C_UNK func_Boss_E0880AAC_AAC();
