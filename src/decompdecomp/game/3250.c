@@ -28,6 +28,18 @@ extern f32 m2c_fbits;
 
 s32 func_game_E000449C_409C();
 M2C_UNK func_game_E0003CF8_38F8(M2C_UNK, s32, M2C_UNK);       /* extern */
+void func_game_E00037DC_33DC(void) {
+    M2C_UNK func_game_E00026D8_22D8(s32, M2C_UNK, s32);
+    extern s32 D_game_E00FD978_FD578;
+    extern s32 D_game_E0134E34_134A34;
+    extern s32 D_game_E013C17C_13BD7C;
+    extern s32 D_game_E013C18C_13BD8C;
+    func_game_E00026D8_22D8(D_game_E013C17C_13BD7C, 0x7FFF0BAD, D_game_E00FD978_FD578 - D_game_E013C17C_13BD7C);
+    if (D_game_E0134E34_134A34 != 0) {
+        func_game_E00026D8_22D8(D_game_E0134E34_134A34, 0x7FFF0BAD, D_game_E013C18C_13BD8C - D_game_E0134E34_134A34);
+    }
+}
+
 s32 func_game_E0003970_3570(s32 arg0, M2C_UNK arg1, s32 arg2) {
     s32 func_game_E000395C_355C(s32);
     s32 func_game_E00039C4_35C4(s32, M2C_UNK);
