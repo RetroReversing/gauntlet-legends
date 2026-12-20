@@ -122,6 +122,20 @@ s32 func_game_E004DE3C_4DA3C(s32 arg0) {
     return var_s1;
 }
 
+void func_game_E004E15C_4DD5C(void) {
+    M2C_UNK func_game_E004DFC0_4DBC0(s32);
+    s32 var_s0;
+
+    func_game_E00649B0_645B0();
+    var_s0 = 0;
+    do {
+        if (func_game_E004D088_4CC88(var_s0) != 0) {
+            func_game_E004DFC0_4DBC0(var_s0);
+        }
+        var_s0 += 1;
+    } while (var_s0 < 4);
+}
+
 extern char stream_state[];
 s32 func_game_E004E394_4DF94(void);
 void func_game_E004E3F8_4DFF8(void) {
