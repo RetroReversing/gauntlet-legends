@@ -38,3 +38,26 @@ void func_game_E000A994_A594(s32 arg0) {
 void func_game_E000A9E0_A5E0(s32 arg0) {
     func_game_E000A8CC_A4CC(&D_game_E00AD4C0_AD0C0, arg0);
 }
+
+void func_game_E000AE60_AA60(s32 arg0, s32 arg1, s32 arg2) {
+    M2C_UNK func_game_E00990B0_98CB0(s32, s32);
+    M2C_UNK func_game_E0099470_99070(s32, s32);
+    s32 func_game_E0099A00_99600(M2C_UNK *, M2C_UNK *, M2C_UNK);
+    M2C_UNK func_game_E009E4E0_9E0E0(M2C_UNK *, M2C_UNK, M2C_UNK, s32, s32, s32, M2C_UNK *);
+    extern M2C_UNK D_game_E0139BA8_1397A8;
+    extern M2C_UNK D_game_E013C0B8_13BCB8;
+    M2C_UNK sp20;
+    s32 temp_s0;
+
+    do {
+
+    } while (func_game_E0099A00_99600(&D_game_E013C0B8_13BCB8, &sp20, 0) != -1);
+    temp_s0 = ((u32) (arg2 + 0xF) >> 4) * 0x10;
+    func_game_E0099470_99070(arg1, temp_s0);
+    func_game_E00990B0_98CB0(arg1, temp_s0);
+    func_game_E009E4E0_9E0E0(&D_game_E0139BA8_1397A8, 0, 0, arg0, arg1, arg2, &D_game_E013C0B8_13BCB8);
+    do {
+
+    } while (func_game_E0099A00_99600(&D_game_E013C0B8_13BCB8, &sp20, 0) == -1);
+}
+
