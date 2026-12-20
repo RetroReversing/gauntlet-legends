@@ -28,6 +28,13 @@ extern f32 m2c_fbits;
 
 M2C_UNK func_game_E000A8CC_A4CC(M2C_UNK *, s32);              /* extern */
 extern M2C_UNK D_game_E00AD4C0_AD0C0;
+void func_game_E000A994_A594(s32 arg0) {
+    M2C_UNK func_game_E00104C0_100C0(M2C_UNK *, M2C_UNK *);
+    extern M2C_UNK D_game_E00AD528_AD128;
+    func_game_E00104C0_100C0(&D_game_E00AD528_AD128, &D_game_E00AD4C0_AD0C0);
+    func_game_E000A8CC_A4CC(&D_game_E00AD528_AD128, arg0);
+}
+
 void func_game_E000A9E0_A5E0(s32 arg0) {
     func_game_E000A8CC_A4CC(&D_game_E00AD4C0_AD0C0, arg0);
 }
