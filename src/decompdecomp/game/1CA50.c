@@ -46,6 +46,11 @@ void func_game_E001E134_1DD34(void) {
     func_game_E001C7E8_1C3E8();
 }
 
+void func_game_E001E15C_1DD5C(void) {
+    func_game_E000408C_3C8C(0x4C4F4B31);
+    func_game_E001C7E8_1C3E8();
+}
+
 void func_game_E001E184_1DD84(void) {
     func_game_E000408C_3C8C(0x4C4F4B31);
 }
