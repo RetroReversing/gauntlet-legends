@@ -269,6 +269,29 @@ void func_Transitions_E081A424_1A424(s32 arg0, M2C_UNK arg1, M2C_UNK arg2) {
     func_Transitions_E0801B40_1B40(arg0, arg2, 0x1AA, 0, -1, temp_s3, temp_s2, temp_s1, temp_s0, func_E00392CC(0x178), 0);
 }
 
+void func_Transitions_E081A4E4_1A4E4(s32 arg0, s32 arg1) {
+    M2C_UNK var_s0;
+    M2C_UNK var_s3;
+    M2C_UNK var_s4;
+    s32 temp_s0;
+    s32 temp_s1;
+    s32 temp_s2;
+
+    var_s4 = -1;
+    var_s3 = 0;
+    if (arg1 == 0x10) {
+        var_s0 = 0x128;
+        var_s4 = 0x162;
+        var_s3 = 0x13;
+    } else {
+        var_s0 = 0x120;
+    }
+    temp_s2 = func_E00392CC(0x15F);
+    temp_s1 = func_E00392CC(0x160);
+    temp_s0 = func_E00392CC(var_s0);
+    func_Transitions_E0801B40_1B40(arg0, var_s3, var_s4, 4, 0x184, temp_s2, temp_s1, temp_s0, func_E00392CC(0x161), 0, 0);
+}
+
 s32 func_E000853C();                                /* extern */
 s32 func_Transitions_E081A828_1A828(s32 arg0) {
     return func_E000853C() & arg0 & 0xFF;
