@@ -66,3 +66,13 @@ void func_game_E000AE60_AA60(s32 arg0, s32 arg1, s32 arg2) {
     } while (func_game_E0099A00_99600(&D_game_E013C0B8_13BCB8, &sp20, 0) == -1);
 }
 
+M2C_UNK func_game_E000AF2C_AB2C(M2C_UNK *, M2C_UNK, M2C_UNK, M2C_UNK, s32); /* extern */
+M2C_UNK func_game_E0013538_13138(M2C_UNK *, M2C_UNK *, s32, M2C_UNK); /* extern */
+extern M2C_UNK D_game_E00A8A38_A8638;
+void func_game_E000B884_B484(s32 arg0, M2C_UNK arg1) {
+    u8 sp18[0xC8];
+
+    func_game_E0013538_13138(sp18, &D_game_E00A8A38_A8638, arg0, arg1);
+    func_game_E000AF2C_AB2C(sp18, 0, 0, 0, 0);
+}
+
