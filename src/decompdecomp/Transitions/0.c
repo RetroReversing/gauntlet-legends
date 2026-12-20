@@ -160,3 +160,7 @@ s32 func_Transitions_E081B780_1B780(s32 arg0) {
     return var_v1;
 }
 
+s32 func_Transitions_E081BF3C_1BF3C(void *arg0) {
+    return (s32) ((f32) M2C_FIELD(arg0, s16 *, 2) * 0.8f);
+}
+
