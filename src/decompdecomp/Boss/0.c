@@ -138,6 +138,31 @@ void func_Boss_E0884988_4988(void *arg0) {
     }
 }
 
+void func_Boss_E08849EC_49EC(void *arg0, void *arg1) {
+    M2C_UNK func_E0013570(s32, void *);
+    M2C_UNK func_E00286CC(s32, void *, M2C_UNK);
+    s32 temp_a0;
+    s32 temp_s2;
+
+    temp_s2 = arg0 + 0xC;
+    func_E0013570(temp_s2, arg1 + 0xC);
+    temp_a0 = M2C_FIELD(arg1, s32 *, 0x8C);
+    M2C_FIELD(arg1, f32 *, 0x40) = (f32) M2C_FIELD(arg0, f32 *, 0x40);
+    M2C_FIELD(arg1, f32 *, 0x44) = (f32) M2C_FIELD(arg0, f32 *, 0x44);
+    M2C_FIELD(arg1, f32 *, 0x48) = (f32) M2C_FIELD(arg0, f32 *, 0x48);
+    M2C_FIELD(arg1, f32 *, 0x4C) = (f32) M2C_FIELD(arg0, f32 *, 0x4C);
+    M2C_FIELD(arg1, f32 *, 0x50) = (f32) M2C_FIELD(arg0, f32 *, 0x50);
+    M2C_FIELD(arg1, f32 *, 0x54) = (f32) M2C_FIELD(arg0, f32 *, 0x54);
+    if (temp_a0 != 0) {
+        func_E00286CC(temp_a0, arg1 + 0x178, 0);
+        M2C_FIELD(arg1, f32 *, 0x30) = (f32) M2C_FIELD(arg1, f32 *, 0x19C);
+        M2C_FIELD(arg1, f32 *, 0x34) = (f32) M2C_FIELD(arg1, f32 *, 0x1A0);
+        M2C_FIELD(arg1, f32 *, 0x38) = (f32) M2C_FIELD(arg1, f32 *, 0x1A4);
+        return;
+    }
+    func_E0013570(temp_s2, arg1 + 0x178);
+}
+
 void func_Boss_E0885870_5870(void) {
     extern s32 D_Boss_E088E514_E514;
     D_Boss_E088E514_E514 = 0;
