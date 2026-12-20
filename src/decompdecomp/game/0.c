@@ -59,3 +59,38 @@ void func_game_E00009F0_5F0(s32 arg0, s32 arg1) {
     D_game_E00ACF0C_ACB0C = 0;
 }
 
+s32 func_game_E0002218_1E18(s32 arg0, s32 arg1) {
+    M2C_UNK func_game_E00990B0_98CB0(s32, M2C_UNK);
+    s32 func_game_E0099A00_99600(M2C_UNK *, M2C_UNK *, M2C_UNK);
+    M2C_UNK func_game_E009E4E0_9E0E0(M2C_UNK *, M2C_UNK, M2C_UNK, s32, s32, s32, M2C_UNK *);
+    M2C_UNK func_game_E00020C4_1CC4();
+    extern s32 D_game_E0002310_1F10;
+    extern s32 D_game_E000363C_323C;
+    extern s32 D_game_E00ACEF4_ACAF4;
+    extern s32 D_game_E00ACEF8_ACAF8;
+    extern s32 D_game_E00ACEFC_ACAFC;
+    extern s32 D_game_E00ACF14_ACB14;
+    extern s32 D_game_E00ACF18_ACB18;
+    extern M2C_UNK D_game_E00ACF20_ACB20;
+    extern s32 D_game_E00EB470_EB070;
+    extern s32 D_game_E0132CA0_1328A0;
+    extern M2C_UNK D_game_E013C0B8_13BCB8;
+    M2C_UNK sp20;
+
+    D_game_E00ACEFC_ACAFC = arg1;
+    D_game_E00ACF14_ACB14 = arg0;
+    D_game_E00ACF18_ACB18 = 1;
+    D_game_E00ACEF4_ACAF4 = D_game_E0132CA0_1328A0;
+    D_game_E00ACEF8_ACAF8 = D_game_E0132CA0_1328A0;
+    func_game_E00990B0_98CB0(D_game_E0132CA0_1328A0, 0x800);
+    func_game_E009E4E0_9E0E0(&D_game_E00ACF20_ACB20, 0, 0, arg0, D_game_E00ACEF4_ACAF4, 0x800, &D_game_E013C0B8_13BCB8);
+    func_game_E00009F0_5F0(D_game_E00EB470_EB070, 0x2800);
+    D_game_E0002310_1F10 = D_game_E000363C_323C;
+    func_game_E00020C4_1CC4();
+    do {
+
+    } while (func_game_E0099A00_99600(&D_game_E013C0B8_13BCB8, &sp20, 0) == -1);
+    D_game_E000363C_323C = 0x3B9AC9FF;
+    return D_game_E00ACF14_ACB14 - arg0;
+}
+
