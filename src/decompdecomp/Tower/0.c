@@ -72,6 +72,27 @@ void func_Tower_E0861210_1210(void) {
     }
 }
 
+void func_Tower_E0861260_1260(void) {
+    M2C_UNK func_E00173B8(s32);
+    extern s32 D_Tower_E086ADAC_ADAC;
+    extern s32 D_Tower_E086ADD4_ADD4;
+    extern s32 D_Tower_E086ADE4_ADE4;
+    extern s32 D_Tower_E086AEF0_AEF0;
+    extern s32 D_Tower_E086B028_B028;
+    if (D_Tower_E086AD74_AD74 != 0) {
+        if (D_Tower_E086AEF0_AEF0 != 0) {
+            if (D_Tower_E086B028_B028 != 0) {
+                func_E00173B8(D_Tower_E086B028_B028);
+            }
+            D_Tower_E086AEF0_AEF0 = 0;
+        }
+        D_Tower_E086ADAC_ADAC = 0;
+        func_E002F708(D_Tower_E086AD74_AD74, 0x52454459);
+        D_Tower_E086ADD4_ADD4 = 1;
+        D_Tower_E086ADE4_ADE4 = 0;
+    }
+}
+
 void func_Tower_E0864E74_4E74(void) {
 
 }
