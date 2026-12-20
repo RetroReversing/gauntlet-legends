@@ -34,6 +34,16 @@ s32 func_Transitions_E080F4D4_F4D4(s32 arg0, s32 arg1, s32 arg2) {
     return arg1 + ((arg0 * arg2) / 255);
 }
 
+s32 func_Transitions_E080F504_F504(void *arg0, s32 arg1, s32 arg2) {
+    s32 var_a1;
+
+    var_a1 = arg1;
+    if ((arg2 != 0) && (M2C_FIELD(arg0, u8 *, 0x19) & 0x10)) {
+        var_a1 += 3;
+    }
+    return var_a1;
+}
+
 void func_Transitions_E080FD54_FD54(void) {
 
 }
