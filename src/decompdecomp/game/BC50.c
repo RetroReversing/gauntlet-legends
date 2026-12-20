@@ -70,6 +70,15 @@ void func_game_E000CEE0_CAE0(s32 *arg0) {
     *arg0 = 0;
 }
 
+s32 func_game_E000BDE8_B9E8();
+extern char D_game_E00A8E60_A8A60[];
+extern char D_game_E00AE510_AE110[];
+void func_game_E000CEE8_CAE8(u32 arg0) {
+    if ((arg0 < (u32) &D_game_E00AE510_AE110) || ((u32) (D_game_E00AE510_AE110 + 0x1F0) < arg0)) {
+        func_game_E000BDE8_B9E8(D_game_E00A8E60_A8A60);
+    }
+}
+
 M2C_UNK func_game_E000D850_D450(f32, M2C_UNK, M2C_UNK);       /* extern */
 void func_game_E000DA0C_D60C(f32 arg0) {
     func_game_E000D850_D450(arg0 * 0.8f, 0, 1);
