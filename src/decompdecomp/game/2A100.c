@@ -63,3 +63,15 @@ s32 func_game_E002A930_2A530(s32 arg0) {
     return 0;
 }
 
+void func_game_E002B03C_2AC3C(s32 arg0) {
+    extern s32 D_game_E0130424_130024;
+    extern void *D_game_E0142F34_142B34;
+    void *temp_v1;
+
+    temp_v1 = D_game_E0142F34_142B34;
+    D_game_E0130424_130024 = arg0;
+    D_game_E0142F34_142B34 = temp_v1 + 8;
+    M2C_FIELD(temp_v1, s32 *, 0) = 0xE3000A01;
+    M2C_FIELD(temp_v1, s32 *, 4) = arg0;
+}
+
