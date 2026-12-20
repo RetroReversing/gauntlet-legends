@@ -132,6 +132,19 @@ loop_2:
     } while (var_t0 < 3);
 }
 
+void func_game_E00147A0_143A0(void *arg0, void *arg1, void *arg2) {
+    f32 temp_f0;
+    f32 temp_f10;
+    f32 temp_f6;
+
+    temp_f10 = M2C_FIELD(arg0, f32 *, 0);
+    temp_f0 = M2C_FIELD(arg1, f32 *, 0);
+    temp_f6 = -((temp_f10 * temp_f0) + (M2C_FIELD(arg0, f32 *, 4) * M2C_FIELD(arg1, f32 *, 4)) + (M2C_FIELD(arg0, f32 *, 8) * M2C_FIELD(arg1, f32 *, 8)));
+    M2C_FIELD(arg2, f32 *, 0) = (f32) ((2.0f * temp_f0 * temp_f6) + temp_f10);
+    M2C_FIELD(arg2, f32 *, 4) = (f32) ((2.0f * M2C_FIELD(arg1, f32 *, 4) * temp_f6) + M2C_FIELD(arg0, f32 *, 4));
+    M2C_FIELD(arg2, f32 *, 8) = (f32) ((2.0f * M2C_FIELD(arg1, f32 *, 8) * temp_f6) + M2C_FIELD(arg0, f32 *, 8));
+}
+
 void func_game_E001515C_14D5C(void) {
     func_game_E0010CC0_108C0();
 }
