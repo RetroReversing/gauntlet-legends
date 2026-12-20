@@ -259,6 +259,25 @@ void func_game_E006386C_6346C(f32 arg0) {
     func_game_E007E184_7DD84(arg0);
 }
 
+void func_game_E00645C4_641C4(void *arg0) {
+    M2C_UNK func_game_E00307C8_303C8(s32);
+    M2C_UNK func_game_E0061FA8_61BA8(s32);
+    s32 temp_a0;
+    s32 temp_a0_2;
+
+    temp_a0 = M2C_FIELD(arg0, s32 *, 8);
+    if (temp_a0 != 0) {
+        func_game_E00307C8_303C8(temp_a0);
+        M2C_FIELD(arg0, s32 *, 8) = 0;
+    }
+    temp_a0_2 = M2C_FIELD(arg0, s32 *, 0xC);
+    if (temp_a0_2 != 0) {
+        func_game_E0061FA8_61BA8(temp_a0_2);
+        M2C_FIELD(arg0, s32 *, 0xC) = 0;
+    }
+    M2C_FIELD(arg0, s8 *, 0) = 0;
+}
+
 M2C_UNK func_game_E007E2E8_7DEE8();                            /* extern */
 M2C_UNK func_game_E006697C_6657C();                            /* extern */
 M2C_UNK func_game_E007AA80_7A680();                            /* extern */
