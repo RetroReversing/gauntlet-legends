@@ -61,3 +61,7 @@ s32 func_game_E0087E00_87A00(s32 channel) {
     return func_game_E0087A94_87694(channel, channel + 322) & 0xffff;
 }
 
+s32 func_game_E0087E20_87A20(s32 channel) {
+    return func_game_E0087A94_87694(channel, channel + 340) & 0xffff;
+}
+
