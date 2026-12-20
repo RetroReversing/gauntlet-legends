@@ -33,6 +33,26 @@ void func_game_E0091F90_91B90(s32 value, s32 channel, s32 arg2) {
     *((s32 *)((s8 *)&D_game_E00E52E0_E4EE0 + ((slot & 255) * 4))) = (((unsigned)value << 3) * 3 << 9) / 240;
 }
 
+void func_game_E0092008_91C08(void *arg0) {
+    M2C_UNK func_game_E0087950_87550(u8, u8, M2C_UNK);
+    s32 temp_a1;
+    u8 temp_v1;
+
+    temp_a1 = M2C_FIELD(arg0, s32 *, 0x24);
+    if (!(temp_a1 & 0x80000)) {
+        if ((M2C_FIELD(arg0, u8 *, 0x98) == 1) && !(temp_a1 & 0x2000)) {
+            M2C_FIELD(arg0, s32 *, 0x8C) = 0;
+        } else {
+            M2C_FIELD(arg0, s32 *, 0x8C) = (s32) M2C_FIELD(arg0, s32 *, 0x90);
+        }
+        M2C_FIELD(arg0, s32 *, 0x94) = (s32) (M2C_FIELD(arg0, u8 *, 0xC1) << 0x10);
+    }
+    temp_v1 = M2C_FIELD(arg0, u8 *, 0x4A);
+    if (temp_v1 != 0xFF) {
+        func_game_E0087950_87550(temp_v1, M2C_FIELD(arg0, u8 *, 0x4B), 1);
+    }
+}
+
 s32 func_game_E0092080_91C80(s32, s32, s32);                   /* extern */
 s32 func_game_E0087994_87594(s32, s32);                        /* extern */
 s32 func_game_E009228C_91E8C(s32 arg0, s32 arg1, s32 arg2) {
