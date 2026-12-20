@@ -205,6 +205,18 @@ void func_game_E0057EAC_57AAC(void) {
     }
 }
 
+s32 func_game_E0058318_57F18(void) {
+    M2C_UNK func_game_E0057904_57504();
+    M2C_UNK func_game_E0057B28_57728();
+    M2C_UNK func_game_E0057B90_57790(M2C_UNK, M2C_UNK, s16, s16);
+    extern s16 D_game_E00EB0D8_EACD8;
+    extern s16 D_game_E00EB0DC_EACDC;
+    func_game_E0057904_57504();
+    func_game_E0057B90_57790(0, 0, D_game_E00EB0D8_EACD8, D_game_E00EB0DC_EACDC);
+    func_game_E0057B28_57728();
+    return 1;
+}
+
 void func_game_E005B9AC_5B5AC(void) {
 
 }
