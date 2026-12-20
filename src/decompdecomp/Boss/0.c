@@ -41,6 +41,17 @@ void func_Boss_E0880B1C_B1C(void) {
 
 }
 
+void func_Boss_E0880BA4_BA4(void *arg0) {
+    M2C_UNK func_E00307C8(s32);
+    s32 temp_a0;
+
+    temp_a0 = M2C_FIELD(arg0, s32 *, 8);
+    if (temp_a0 != 0) {
+        func_E00307C8(temp_a0);
+    }
+    M2C_FIELD(arg0, s32 *, 0xC) = 0;
+}
+
 s32 func_Boss_E0881A18_1A18(void) {
     return 0x1E;
 }
