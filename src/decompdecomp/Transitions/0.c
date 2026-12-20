@@ -30,6 +30,20 @@ void func_Transitions_E080E6C8_E6C8(void) {
 
 }
 
+s32 func_Transitions_E080EAFC_EAFC(void *arg0, s32 arg1) {
+    s32 var_v1;
+    void *temp_a0;
+
+    temp_a0 = M2C_FIELD(arg0, M2C_UNK **, 0x14);
+    var_v1 = 0;
+    if (arg1 & M2C_FIELD(temp_a0, s32 *, 0xC)) {
+        var_v1 = 1;
+    } else if (arg1 & M2C_FIELD(temp_a0, s32 *, 0x10)) {
+        var_v1 = -1;
+    }
+    return var_v1;
+}
+
 s32 func_Transitions_E080F4D4_F4D4(s32 arg0, s32 arg1, s32 arg2) {
     return arg1 + ((arg0 * arg2) / 255);
 }
