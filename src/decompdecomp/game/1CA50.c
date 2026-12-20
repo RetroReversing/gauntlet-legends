@@ -40,6 +40,12 @@ void func_game_E001D79C_1D39C(s32 arg0, s32 arg1, s32 arg2) {
     func_game_E0026560_26160(temp_a1 | (arg2 << 0xA), temp_a1);
 }
 
+void func_game_E001E134_1DD34(void) {
+    M2C_UNK func_game_E001C7E8_1C3E8();
+    func_game_E000408C_3C8C(0x214B524E);
+    func_game_E001C7E8_1C3E8();
+}
+
 void func_game_E001E184_1DD84(void) {
     func_game_E000408C_3C8C(0x4C4F4B31);
 }
