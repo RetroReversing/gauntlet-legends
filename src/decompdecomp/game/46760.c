@@ -31,6 +31,19 @@ void func_game_E0046B60_46760(void) {
     func_game_E0009D40_9940();
 }
 
+void func_game_E00470F8_46CF8(void) {
+    M2C_UNK func_game_E0047060_46C60(s32);
+    extern s32 D_game_E0127764_127364;
+    s32 var_s0;
+
+    var_s0 = 0;
+    do {
+        func_game_E0047060_46C60(var_s0);
+        var_s0 += 1;
+    } while (var_s0 < 4);
+    D_game_E0127764_127364 = 0;
+}
+
 void func_game_E0047224_46E24(void) {
     extern s8 D_game_E00FD303_FCF03;
     s32 var_a0;
