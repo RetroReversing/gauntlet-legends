@@ -88,6 +88,12 @@ void func_Transitions_E0810384_10384(s32 arg0) {
     func_8013A0D0(arg0, 0);
 }
 
+void func_Transitions_E0812B00_12B00(void *arg0, M2C_UNK arg1, M2C_UNK arg2) {
+    s32 func_Transitions_E08014B4_14B4(s32, M2C_UNK, M2C_UNK);
+    M2C_UNK func_Transitions_E0812AD0_12AD0(s32, M2C_UNK);
+    func_Transitions_E0812AD0_12AD0(func_Transitions_E08014B4_14B4(M2C_FIELD(arg0, s32 *, 0x30), 0, arg1), arg2);
+}
+
 void func_Transitions_E0815D44_15D44(s32 arg0) {
     M2C_UNK func_Transitions_E0815C94_15C94(M2C_UNK, s32);
     func_Transitions_E0815C94_15C94(-1, arg0);
