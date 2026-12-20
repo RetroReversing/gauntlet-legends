@@ -76,3 +76,53 @@ s32 func_game_E0020220_1FE20(void *arg0) {
     return var_a1;
 }
 
+void func_game_E0020874_20474(void) {
+    extern s8 D_game_E00AF080_AEC80;
+    extern s8 D_game_E00AF081_AEC81;
+    extern s8 D_game_E00AF082_AEC82;
+    extern s8 D_game_E00AF083_AEC83;
+    extern s8 D_game_E00AF084_AEC84;
+    s32 var_v1;
+    s32 var_v1_2;
+    s32 var_v1_3;
+    s32 var_v1_4;
+    s32 var_v1_5;
+    s32 var_v1_6;
+
+    var_v1 = 5;
+    D_game_E00AF082_AEC82 = 1;
+    D_game_E00AF080_AEC80 = 0;
+    D_game_E00AF081_AEC81 = 0;
+    D_game_E00AF083_AEC83 = 2;
+    D_game_E00AF084_AEC84 = 2;
+    do {
+        (&D_game_E00AF080_AEC80)[var_v1] = 3;
+        var_v1 += 1;
+    } while (var_v1 < 9);
+    var_v1_2 = 9;
+    do {
+        (&D_game_E00AF080_AEC80)[var_v1_2] = 4;
+        var_v1_2 += 1;
+    } while (var_v1_2 < 0x11);
+    var_v1_3 = 0x11;
+    do {
+        (&D_game_E00AF080_AEC80)[var_v1_3] = 5;
+        var_v1_3 += 1;
+    } while (var_v1_3 < 0x21);
+    var_v1_4 = 0x21;
+    do {
+        (&D_game_E00AF080_AEC80)[var_v1_4] = 6;
+        var_v1_4 += 1;
+    } while (var_v1_4 < 0x41);
+    var_v1_5 = 0x41;
+    do {
+        (&D_game_E00AF080_AEC80)[var_v1_5] = 7;
+        var_v1_5 += 1;
+    } while (var_v1_5 < 0x81);
+    var_v1_6 = 0x81;
+    do {
+        (&D_game_E00AF080_AEC80)[var_v1_6] = 8;
+        var_v1_6 += 1;
+    } while (var_v1_6 < 0x101);
+}
+
