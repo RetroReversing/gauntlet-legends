@@ -60,3 +60,19 @@ void func_game_E001E1A4_1DDA4(void) {
     func_game_E0003BCC_37CC(4, 0x4C4F4B31);
 }
 
+s32 func_game_E0020220_1FE20(void *arg0) {
+    s16 temp_a2;
+    s16 temp_v1;
+    s32 var_a1;
+
+    temp_a2 = M2C_FIELD(arg0, s16 *, 6);
+    var_a1 = 0;
+    if (temp_a2 == M2C_FIELD(arg0, s16 *, 0x14)) {
+        temp_v1 = M2C_FIELD(arg0, s16 *, 8);
+        if ((temp_v1 == M2C_FIELD(arg0, s16 *, 0x16)) && (temp_a2 == M2C_FIELD(arg0, s16 *, 0x22))) {
+            var_a1 = temp_v1 == M2C_FIELD(arg0, s16 *, 0x24);
+        }
+    }
+    return var_a1;
+}
+
