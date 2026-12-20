@@ -101,6 +101,14 @@ void func_game_E00136B8_132B8(void *arg0, void *arg1) {
     M2C_FIELD(arg1, f32 *, 0x20) = (f32) M2C_FIELD(arg0, f32 *, 0x20);
 }
 
+void func_game_E00136B8_132B8(void *, void *); /* matched callee */
+void func_game_E0013704_13304(void *arg0, void *arg1) {
+    func_game_E00136B8_132B8(arg0, arg1);
+    M2C_FIELD(arg1, f32 *, 0x24) = (f32) -((M2C_FIELD(arg0, f32 *, 0x24) * M2C_FIELD(arg0, f32 *, 0)) + (M2C_FIELD(arg0, f32 *, 0x28) * M2C_FIELD(arg0, f32 *, 4)) + (M2C_FIELD(arg0, f32 *, 0x2C) * M2C_FIELD(arg0, f32 *, 8)));
+    M2C_FIELD(arg1, f32 *, 0x28) = (f32) -((M2C_FIELD(arg0, f32 *, 0x24) * M2C_FIELD(arg0, f32 *, 0xC)) + (M2C_FIELD(arg0, f32 *, 0x28) * M2C_FIELD(arg0, f32 *, 0x10)) + (M2C_FIELD(arg0, f32 *, 0x2C) * M2C_FIELD(arg0, f32 *, 0x14)));
+    M2C_FIELD(arg1, f32 *, 0x2C) = (f32) -((M2C_FIELD(arg0, f32 *, 0x24) * M2C_FIELD(arg0, f32 *, 0x18)) + (M2C_FIELD(arg0, f32 *, 0x28) * M2C_FIELD(arg0, f32 *, 0x1C)) + (M2C_FIELD(arg0, f32 *, 0x2C) * M2C_FIELD(arg0, f32 *, 0x20)));
+}
+
 void func_game_E00137D0_133D0(f32 *arg0, f32 *arg1, f32 arg2) {
     char *var_a0;
     char *var_a1;
