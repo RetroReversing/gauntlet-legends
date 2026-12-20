@@ -100,6 +100,14 @@ void func_game_E000DC5C_D85C(s32 *arg0) {
     *arg0 = 0;
 }
 
+extern char D_game_E00A8EC8_A8AC8[];
+extern char D_game_E00AE718_AE318[];
+void func_game_E000E6B8_E2B8(u32 arg0) {
+    if ((arg0 < (u32) &D_game_E00AE718_AE318) || ((u32) (D_game_E00AE718_AE318 + 0x140) < arg0)) {
+        func_game_E000BDE8_B9E8(D_game_E00A8EC8_A8AC8, arg0);
+    }
+}
+
 extern s32 D_game_E000EEFC_EAFC;
 s32 func_game_E000ED6C_E96C(void) {
     return D_game_E000EEFC_EAFC != 0;
