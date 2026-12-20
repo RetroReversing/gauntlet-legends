@@ -508,6 +508,37 @@ void func_game_E007C2F0_7BEF0(void) {
     } while (var_s0 < 4);
 }
 
+s32 func_game_E007D074_7CC74(void *arg0, void *arg1) {
+    f32 func_game_E00149D8_145D8(f32);
+    M2C_FIELD(arg1, f32 *, 0) = (f32) (M2C_FIELD(arg0, f32 *, 0x18) - M2C_FIELD(arg0, f32 *, 0));
+    M2C_FIELD(arg1, f32 *, 4) = (f32) (M2C_FIELD(arg0, f32 *, 0x1C) - M2C_FIELD(arg0, f32 *, 4));
+    M2C_FIELD(arg1, f32 *, 8) = (f32) (M2C_FIELD(arg0, f32 *, 0x20) - M2C_FIELD(arg0, f32 *, 8));
+    if (M2C_FIELD(arg0, u16 *, 0x48) & 1) {
+        M2C_FIELD(arg0, f32 *, 0x18) = func_game_E00149D8_145D8(M2C_FIELD(arg0, f32 *, 0x18));
+        M2C_FIELD(arg0, f32 *, 0x1C) = func_game_E00149D8_145D8(M2C_FIELD(arg0, f32 *, 0x1C));
+        M2C_FIELD(arg0, f32 *, 0x20) = func_game_E00149D8_145D8(M2C_FIELD(arg0, f32 *, 0x20));
+        M2C_FIELD(arg0, f32 *, 0) = func_game_E00149D8_145D8(M2C_FIELD(arg0, f32 *, 0));
+        M2C_FIELD(arg0, f32 *, 4) = func_game_E00149D8_145D8(M2C_FIELD(arg0, f32 *, 4));
+        M2C_FIELD(arg0, f32 *, 8) = func_game_E00149D8_145D8(M2C_FIELD(arg0, f32 *, 8));
+        M2C_FIELD(arg0, f32 *, 0xC) = func_game_E00149D8_145D8(M2C_FIELD(arg0, f32 *, 0xC));
+        M2C_FIELD(arg0, f32 *, 0x10) = func_game_E00149D8_145D8(M2C_FIELD(arg0, f32 *, 0x10));
+        M2C_FIELD(arg0, f32 *, 0x14) = func_game_E00149D8_145D8(M2C_FIELD(arg0, f32 *, 0x14));
+    }
+    if ((fabsf(M2C_FIELD(arg1, f32 *, 0)) < 0.001f) && (fabsf(M2C_FIELD(arg1, f32 *, 4)) < 0.001f)) {
+        if (fabsf(M2C_FIELD(arg1, f32 *, 8)) < 0.001f) {
+            M2C_FIELD(arg0, s32 *, 0x28) = 0;
+            M2C_FIELD(arg0, s16 *, 0x4A) = 3;
+            M2C_FIELD(arg0, f32 *, 0x18) = (f32) M2C_FIELD(arg0, f32 *, 0);
+            M2C_FIELD(arg0, f32 *, 0x1C) = (f32) M2C_FIELD(arg0, f32 *, 4);
+            M2C_FIELD(arg0, f32 *, 0x20) = (f32) M2C_FIELD(arg0, f32 *, 8);
+            return 0;
+        }
+        /* Duplicate return node #7. Try simplifying control flow for better match */
+        return 1;
+    }
+    return 1;
+}
+
 void func_game_E007F02C_7EC2C(s32 arg0) {
     M2C_UNK D_game_E0080BD0_807D0();
     M2C_UNK D_game_E0080BF0_807F0();
