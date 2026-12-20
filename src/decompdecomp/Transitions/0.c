@@ -213,6 +213,19 @@ void func_Transitions_E0818FD8_18FD8(s32 arg0) {
     func_Transitions_E0801B40_1B40(arg0, 0x1E, 0x1AA, 0, -1, temp_s1, temp_s0_2, func_E00392CC(temp_s0), 0, 0, 0);
 }
 
+void func_Transitions_E0819DCC_19DCC(s32 arg0, M2C_UNK arg1, M2C_UNK arg2) {
+    s32 temp_s0;
+    s32 temp_s1;
+    s32 temp_s2;
+    s32 temp_s3;
+
+    temp_s3 = func_E00392CC(func_Transitions_E0816AF4_16AF4(arg1));
+    temp_s2 = func_E00392CC(0x134);
+    temp_s1 = func_E00392CC(0x135);
+    temp_s0 = func_E00392CC(0x136);
+    func_Transitions_E0801B40_1B40(arg0, arg2, 0x1AA, 0, -1, temp_s3, temp_s2, temp_s1, temp_s0, func_E00392CC(0x137), 0);
+}
+
 void func_Transitions_E0819F4C_19F4C(s32 arg0, M2C_UNK arg1, M2C_UNK arg2) {
     s32 temp_s0;
     s32 temp_s0_2;
