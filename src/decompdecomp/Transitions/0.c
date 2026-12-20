@@ -200,6 +200,19 @@ u8 func_Transitions_E0818C7C_18C7C(void) {
     return D_Transitions_E081B768_1B768;
 }
 
+void func_Transitions_E0818FD8_18FD8(s32 arg0) {
+    s32 func_Transitions_E0816AF4_16AF4(s32);
+    s32 func_Transitions_E0818C5C_18C5C();
+    s32 temp_s0;
+    s32 temp_s0_2;
+    s32 temp_s1;
+
+    temp_s0 = func_Transitions_E0816AF4_16AF4(func_Transitions_E0818C5C_18C5C() & 0xFF);
+    temp_s1 = func_E00392CC(0x125);
+    temp_s0_2 = func_E00392CC(0x124);
+    func_Transitions_E0801B40_1B40(arg0, 0x1E, 0x1AA, 0, -1, temp_s1, temp_s0_2, func_E00392CC(temp_s0), 0, 0, 0);
+}
+
 s32 func_Transitions_E081A1FC_1A1FC();
 void func_Transitions_E081A1E0_1A1E0(s32 arg0, s32 arg1) {
     func_Transitions_E081A1FC_1A1FC(arg0, arg1, 1);
