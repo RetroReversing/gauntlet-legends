@@ -27,6 +27,9 @@ extern f32 m2c_fbits;
 #endif
 
 extern M2C_UNK (*D_game_E00EA06C_E9C6C)();
+extern void (*D_game_E00EA068_E9C68)(void *, int);
+void func_game_E00868B0_864B0(void *buffer) { D_game_E00EA068_E9C68(buffer, 0); }
+
 void func_game_E00868D4_864D4(void) {
     D_game_E00EA06C_E9C6C();
 }
