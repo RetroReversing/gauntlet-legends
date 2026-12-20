@@ -128,6 +128,19 @@ void func_Boss_E0885FDC_5FDC(void) {
     } while (var_v1 >= 0);
 }
 
+void func_Boss_E088785C_785C(void *arg0) {
+    f32 temp_f2;
+    f32 var_f0;
+
+    temp_f2 = M2C_FIELD(arg0, f32 *, 0x1CC);
+    if (temp_f2 <= 0.0f) {
+        var_f0 = M2C_FIELD(M2C_FIELD(arg0, M2C_UNK **, 0), f32 *, 0xAC) + 1.0f;
+    } else {
+        var_f0 = M2C_FIELD(M2C_FIELD(arg0, M2C_UNK **, 0), f32 *, 0xAC) / temp_f2;
+    }
+    M2C_FIELD(arg0, f32 *, 0xC0) = var_f0;
+}
+
 extern s32 D_Boss_E088E520_E520;
 extern s32 D_Boss_E088E528_E528;
 extern s32 D_Boss_E088E524_E524;
