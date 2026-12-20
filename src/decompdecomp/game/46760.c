@@ -65,6 +65,17 @@ s32 func_game_E0047C68_47868(void *arg0, s32 arg1) {
     return (s32) M2C_FIELD(arg0, u8 *, 0x17F) >= arg1;
 }
 
+void func_game_E0047DC4_479C4(void *arg0, void *arg1) {
+    M2C_UNK func_game_E0061934_61534(void *);
+    M2C_FIELD(M2C_FIELD(arg0, M2C_UNK **, 0xC4), f32 *, 0x24) = (f32) M2C_FIELD(arg1, f32 *, 0);
+    M2C_FIELD(M2C_FIELD(arg0, M2C_UNK **, 0xC4), f32 *, 0x28) = (f32) M2C_FIELD(arg1, f32 *, 4);
+    M2C_FIELD(M2C_FIELD(arg0, M2C_UNK **, 0xC4), f32 *, 0x2C) = (f32) M2C_FIELD(arg1, f32 *, 8);
+    M2C_FIELD(M2C_FIELD(arg0, M2C_UNK **, 0xE4), s16 *, 0) = (s16) (s32) (M2C_FIELD(M2C_FIELD(arg0, M2C_UNK **, 0xC4), f32 *, 0x24) * 32.0f);
+    M2C_FIELD(M2C_FIELD(arg0, M2C_UNK **, 0xE4), s16 *, 2) = (s16) (s32) (M2C_FIELD(M2C_FIELD(arg0, M2C_UNK **, 0xC4), f32 *, 0x28) * 32.0f);
+    M2C_FIELD(M2C_FIELD(arg0, M2C_UNK **, 0xE4), s16 *, 4) = (s16) (s32) (M2C_FIELD(M2C_FIELD(arg0, M2C_UNK **, 0xC4), f32 *, 0x2C) * 32.0f);
+    func_game_E0061934_61534(M2C_FIELD(arg0, M2C_UNK **, 0xE4));
+}
+
 s32 func_game_E0048998_48598(void *arg0) {
     M2C_UNK func_game_E0047E6C_47A6C(void *);
     M2C_UNK func_game_E0048158_47D58(void *, M2C_UNK);
