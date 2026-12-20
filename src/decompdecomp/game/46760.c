@@ -420,6 +420,30 @@ void func_game_E007C2F0_7BEF0(void) {
     } while (var_s0 < 4);
 }
 
+void func_game_E007F02C_7EC2C(s32 arg0) {
+    M2C_UNK D_game_E0080BD0_807D0();
+    M2C_UNK D_game_E0080BF0_807F0();
+    extern s32 D_game_E00CB6A0_CB2A0;
+    extern void *D_game_E0142F34_142B34;
+    void *temp_v1;
+    void *temp_v1_2;
+
+    if (arg0 != D_game_E00CB6A0_CB2A0) {
+        D_game_E00CB6A0_CB2A0 = arg0;
+        if (arg0 == 0x300000) {
+            temp_v1 = D_game_E0142F34_142B34;
+            D_game_E0142F34_142B34 = temp_v1 + 8;
+            M2C_FIELD(temp_v1, s32 *, 0) = 0xDE000000;
+            M2C_FIELD(temp_v1, M2C_UNK (**)(), 4) = D_game_E0080BF0_807F0;
+            return;
+        }
+        temp_v1_2 = D_game_E0142F34_142B34;
+        D_game_E0142F34_142B34 = temp_v1_2 + 8;
+        M2C_FIELD(temp_v1_2, s32 *, 0) = 0xDE000000;
+        M2C_FIELD(temp_v1_2, M2C_UNK (**)(), 4) = D_game_E0080BD0_807D0;
+    }
+}
+
 s32 func_game_E007F678_7F278(u8);                   /* static */
 s32 func_game_E007FE54_7FA54(u8 *arg0) {
     s32 temp_v0;
