@@ -26,6 +26,23 @@ extern f32 m2c_fbits;
 #define M2C_OVERFLOW(a) (0)
 #endif
 
+s32 func_Transitions_E08014F8_14F8(void *arg0, s32 arg1) {
+    s32 var_a2;
+    void *var_v1;
+
+    var_v1 = M2C_FIELD(M2C_FIELD(arg0, M2C_UNK **, 8), M2C_UNK **, 0x30);
+    var_a2 = 0;
+    if (var_v1 != arg0) {
+        do {
+            if ((arg1 == 9) || (arg1 == M2C_FIELD(var_v1, u8 *, 0xA1))) {
+                var_a2 += 1;
+            }
+            var_v1 = M2C_FIELD(var_v1, M2C_UNK **, 0);
+        } while (var_v1 != arg0);
+    }
+    return var_a2;
+}
+
 void func_Transitions_E080E6C8_E6C8(void) {
 
 }
