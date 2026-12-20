@@ -65,6 +65,18 @@ s32 func_game_E0047C68_47868(void *arg0, s32 arg1) {
     return (s32) M2C_FIELD(arg0, u8 *, 0x17F) >= arg1;
 }
 
+f32 func_game_E0048ACC_486CC(void *arg0, f32 arg1) {
+    M2C_UNK func_game_E00135B8_131B8(M2C_UNK *, s32);
+    M2C_UNK func_game_E0013A70_13670(f32, s32);
+    extern M2C_UNK D_game_E00A929C_A8E9C;
+    if (M2C_FIELD(arg0, f32 *, 0xA4) != arg1) {
+        M2C_FIELD(arg0, f32 *, 0xA4) = arg1;
+        func_game_E00135B8_131B8(&D_game_E00A929C_A8E9C, M2C_FIELD(arg0, s32 *, 0xC4));
+        func_game_E0013A70_13670(M2C_FIELD(arg0, f32 *, 0xA4), M2C_FIELD(arg0, s32 *, 0xC4));
+    }
+    return M2C_FIELD(arg0, f32 *, 0xA4);
+}
+
 M2C_UNK func_game_E002F708_2F308(s32);                         /* extern */
 M2C_UNK func_game_E00300DC_2FCDC(s32, s32);                    /* extern */
 void func_game_E0048C70_48870(void *arg0) {
