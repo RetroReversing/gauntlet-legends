@@ -320,6 +320,22 @@ void func_game_E005B9AC_5B5AC(void) {
 
 }
 
+M2C_UNK func_game_E0014974_14574(f32 *, f32 *, M2C_UNK *);     /* extern */
+void func_game_E005D6A0_5D2A0(void *arg0, void *arg1) {
+    f32 sp10[3];
+    f32 sp20;
+    M2C_UNK sp24;
+
+    if ((M2C_FIELD(arg0, s32 *, 0xB8) == 0) || ((u32) M2C_FIELD(arg0, u32 *, 0x158) >= 2U)) {
+        sp10[0] = M2C_FIELD(arg1, f32 *, 0) - M2C_FIELD(M2C_FIELD(arg0, M2C_UNK **, 0xC), f32 *, 0x1C);
+        sp10[1] = M2C_FIELD(arg1, f32 *, 4) - M2C_FIELD(M2C_FIELD(arg0, M2C_UNK **, 0xC), f32 *, 0x20);
+        sp10[2] = M2C_FIELD(arg1, f32 *, 8) - M2C_FIELD(M2C_FIELD(arg0, M2C_UNK **, 0xC), f32 *, 0x24);
+        func_game_E0014974_14574(sp10, &sp20, &sp24);
+        M2C_FIELD(arg0, f32 *, 0xD8) = sp20;
+        M2C_FIELD(arg0, f32 *, 0xE0) = sp20;
+    }
+}
+
 void func_game_E005DB00_5D700(void *arg0, void *arg1) {
     M2C_FIELD(arg0, s32 *, 0x12C) = 0;
     M2C_FIELD(arg0, s32 *, 0x130) = 0;
