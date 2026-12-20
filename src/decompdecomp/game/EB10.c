@@ -46,6 +46,14 @@ void func_game_E000F1F4_EDF4(void) {
 
 }
 
+void func_game_E000F1FC_EDFC(void) {
+    M2C_UNK func_game_E0010184_FD84(M2C_UNK, M2C_UNK (*)(), M2C_UNK);
+    M2C_UNK func_game_E000F238_EE38();
+    M2C_UNK func_game_E000F46C_F06C();
+    func_game_E0010184_FD84(3, func_game_E000F46C_F06C, 0);
+    func_game_E0010184_FD84(2, func_game_E000F238_EE38, 0);
+}
+
 extern f32 D_game_E01349A4_1345A4;
 f32 func_game_E000F364_EF64(void) {
     return D_game_E01349A4_1345A4;
