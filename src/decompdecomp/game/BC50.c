@@ -108,6 +108,18 @@ void func_game_E000E6B8_E2B8(u32 arg0) {
     }
 }
 
+void func_game_E000C408_C008(void); /* matched callee */
+void func_game_E000C430_C030(void); /* matched callee */
+void func_game_E000E6B8_E2B8(u32); /* matched callee */
+void func_game_E000ECCC_E8CC(u32 arg0) {
+    if (((~arg0 == 0) | (arg0 == 0)) == 0) {
+        func_game_E000E6B8_E2B8(arg0);
+        func_game_E000C408_C008();
+        M2C_FIELD(arg0, s32 *, 0x14) = 1;
+        func_game_E000C430_C030();
+    }
+}
+
 extern s32 D_game_E000EEFC_EAFC;
 s32 func_game_E000ED6C_E96C(void) {
     return D_game_E000EEFC_EAFC != 0;
